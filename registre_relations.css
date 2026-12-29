@@ -1,1 +1,172 @@
-#ep-ships{width:100%;max-width:1000px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}#ep-ships *{box-sizing:border-box}#ep-ships .ship-banner{height:115px;background:linear-gradient(180deg,rgba(20,43,55,.15),rgba(20,43,55,.9)),url('') center 50%/cover;border:1px solid #a76635;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}#ep-ships .ship-banner-title{font:normal 29px Cinzel,Georgia,serif;letter-spacing:7px;color:#e4dfd2}#ep-ships .ship-banner-sub{font:9px Arial,sans-serif;letter-spacing:4px;color:#dfb77d;margin-top:8px}#ep-ships .ship-intro{background:#e4dfd2;padding:20px 25px;margin-top:10px;border:1px solid #a76635}#ep-ships .ship-intro-title{font:normal 17px Cinzel,Georgia,serif;letter-spacing:3px;color:#234455;margin-bottom:10px}#ep-ships .ship-intro-text{font:12px/1.8 Arial,sans-serif;color:#3d4545;text-align:justify}#ep-ships .ship-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:15px}#ep-ships .ship-nav a{padding:8px 14px;background:#234455;border:1px solid #a76635;color:#dfb77d;text-decoration:none!important;font:9px Arial,sans-serif;letter-spacing:1px}#ep-ships .ship-nav a:hover{background:#a76635;color:#fff}#ep-ships .ship-section{margin-top:10px;background:#e4dfd2;border:1px solid #a76635;scroll-margin-top:15px}#ep-ships .ship-section-title{padding:13px 18px;background:#234455;color:#dfb77d;font:normal 14px Cinzel,Georgia,serif;letter-spacing:3px}#ep-ships .ship-section-desc{padding:12px 18px 5px;font:11px/1.7 Arial,sans-serif;color:#59605d;font-style:italic}#ep-ships .ship-list{padding:5px 18px 15px}#ep-ships .ship-entry{display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 8px;border-bottom:1px solid #b6a58c;font:12px/1.6 Arial,sans-serif;color:#234455;text-align:center}#ep-ships .ship-entry:last-child{border-bottom:0}#ep-ships .ship-entry a{color:#234455;text-decoration:none!important;font-weight:bold}#ep-ships .ship-entry a:hover{color:#a76635}#ep-ships .ship-symbol{color:#a76635;font-size:15px}#ep-ships .ship-footer{text-align:center;padding:18px 5px 8px;font:9px Arial,sans-serif;letter-spacing:3px;color:#dfb77d}@media(max-width:600px){#ep-ships .ship-banner-title{font-size:21px;letter-spacing:4px}#ep-ships .ship-banner-sub{font-size:8px;letter-spacing:2px}#ep-ships .ship-intro{padding:15px}#ep-ships .ship-section-desc{padding:10px 12px 5px}#ep-ships .ship-list{padding:5px 12px 12px}#ep-ships .ship-entry{gap:7px;flex-wrap:wrap}}
+#ep-ships{
+    width:100%;
+    max-width:1000px;
+    margin:20px auto;
+    padding:10px;
+    box-sizing:border-box;
+    background:#263b46;
+    border:1px solid #a76635;
+    color:#e4dfd2;
+    font-family:Georgia,serif;
+}
+#ep-ships *{
+    box-sizing:border-box;
+}
+#ep-ships .ship-banner{
+    height:115px;
+    background:linear-gradient(180deg,rgba(20,43,55,.15),rgba(20,43,55,.9)),url('') center 50%/cover;
+    border:1px solid #a76635;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    text-align:center;
+}
+#ep-ships .ship-banner-title{
+    font:normal 29px Cinzel,Georgia,serif;
+    letter-spacing:7px;
+    color:#e4dfd2;
+}
+#ep-ships .ship-banner-sub{
+    font:9px Arial,sans-serif;
+    letter-spacing:4px;
+    color:#dfb77d;
+    margin-top:8px;
+}
+#ep-ships .ship-intro{
+    background:#e4dfd2;
+    padding:20px 25px;
+    margin-top:10px;
+    border:1px solid #a76635;
+}
+#ep-ships .ship-intro-title{
+    font:normal 17px Cinzel,Georgia,serif;
+    letter-spacing:3px;
+    color:#234455;
+    margin-bottom:10px;
+}
+#ep-ships .ship-intro-text{
+    font:12px/1.8 Arial,sans-serif;
+    color:#3d4545;
+    text-align:justify;
+}
+#ep-ships .ship-nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:7px;
+    margin-top:15px;
+}
+#ep-ships .ship-nav a{
+    padding:8px 14px;
+    border:1px solid currentColor;
+    text-decoration:none!important;
+    font:9px Arial,sans-serif;
+    letter-spacing:1px;
+    transition:background .3s,color .3s;
+}
+#ep-ships .ship-nav .ship-nav-couple{
+    background:#593b4b;
+    border-color:#d99ab5;
+    color:#f0b8cf;
+}
+#ep-ships .ship-nav .ship-nav-couple:hover{
+    background:#d99ab5;
+    color:#263b46;
+}
+#ep-ships .ship-nav .ship-nav-marie{
+    background:#59492c;
+    border-color:#dfb77d;
+    color:#dfb77d;
+}
+#ep-ships .ship-nav .ship-nav-marie:hover{
+    background:#dfb77d;
+    color:#263b46;
+}
+#ep-ships .ship-nav .ship-nav-ship{
+    background:#424b52;
+    border-color:#c5cbd0;
+    color:#d9dfe4;
+}
+#ep-ships .ship-nav .ship-nav-ship:hover{
+    background:#c5cbd0;
+    color:#263b46;
+}
+#ep-ships .ship-section{
+    margin-top:10px;
+    background:#e4dfd2;
+    border:1px solid #a76635;
+    scroll-margin-top:15px;
+}
+#ep-ships .ship-section-title{
+    padding:13px 18px;
+    background:#234455;
+    color:#dfb77d;
+    font:normal 14px Cinzel,Georgia,serif;
+    letter-spacing:3px;
+}
+#ep-ships .ship-section-desc{
+    padding:12px 18px 5px;
+    font:11px/1.7 Arial,sans-serif;
+    color:#59605d;
+    font-style:italic;
+}
+#ep-ships .ship-list{
+    padding:5px 18px 15px;
+}
+#ep-ships .ship-entry{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    padding:12px 8px;
+    border-bottom:1px solid #b6a58c;
+    font:12px/1.6 Arial,sans-serif;
+    color:#234455;
+    text-align:center;
+}
+#ep-ships .ship-entry:last-child{
+    border-bottom:0;
+}
+#ep-ships .ship-entry a{
+    color:#234455;
+    text-decoration:none!important;
+    font-weight:bold;
+}
+#ep-ships .ship-entry a:hover{
+    color:#a76635;
+}
+#ep-ships .ship-symbol{
+    color:#a76635;
+    font-size:15px;
+}
+#ep-ships .ship-footer{
+    text-align:center;
+    padding:18px 5px 8px;
+    font:9px Arial,sans-serif;
+    letter-spacing:3px;
+    color:#dfb77d;
+}
+@media(max-width:600px){
+    #ep-ships .ship-banner-title{
+        font-size:21px;
+        letter-spacing:4px;
+    }
+    #ep-ships .ship-banner-sub{
+        font-size:8px;
+        letter-spacing:2px;
+    }
+    #ep-ships .ship-intro{
+        padding:15px;
+    }
+    #ep-ships .ship-section-desc{
+        padding:10px 12px 5px;
+    }
+    #ep-ships .ship-list{
+        padding:5px 12px 12px;
+    }
+    #ep-ships .ship-entry{
+        gap:7px;
+        flex-wrap:wrap;
+    }
+}
