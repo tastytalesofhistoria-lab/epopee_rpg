@@ -1,0 +1,22 @@
+
+#ep-metiers{width:100%;max-width:1000px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
+#ep-metiers *{box-sizing:border-box}
+#ep-metiers .em-banner{height:115px;background:linear-gradient(180deg,rgba(20,43,55,.15),rgba(20,43,55,.9)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200') center 50%/cover;border:1px solid #a76635;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+#ep-metiers .em-banner-title{font:normal 29px Cinzel,Georgia,serif;letter-spacing:7px;color:#e4dfd2}
+#ep-metiers .em-banner-sub{font:9px Arial,sans-serif;letter-spacing:4px;color:#dfb77d;margin-top:8px}
+#ep-metiers .em-intro{background:#e4dfd2;padding:20px 25px;margin-top:10px;border:1px solid #a76635}
+#ep-metiers .em-intro-title{font:normal 17px Cinzel,Georgia,serif;letter-spacing:3px;color:#234455;margin-bottom:10px}
+#ep-metiers .em-intro-text{font:12px/1.8 Arial,sans-serif;color:#3d4545;text-align:justify}
+#ep-metiers .em-notice{margin-top:12px;padding:12px 15px;background:#d3d0c4;border-left:3px solid #a76635;font:11px/1.7 Arial,sans-serif;color:#3d4545}
+#ep-metiers .em-notice strong{color:#234455}
+#ep-metiers .em-section{margin-top:10px;background:#e4dfd2;border:1px solid #a76635}
+#ep-metiers .em-section-title{padding:13px 18px;background:#234455;color:#dfb77d;font:normal 15px Cinzel,Georgia,serif;letter-spacing:3px}
+#ep-metiers .em-section-content{padding:15px 20px}
+#ep-metiers .em-domain{margin:8px 0 15px}
+#ep-metiers .em-domain-title{font:normal 13px Cinzel,Georgia,serif;letter-spacing:2px;color:#a76635;padding:8px 0;border-bottom:1px solid #b6a58c;margin-bottom:5px}
+#ep-metiers .em-job{padding:8px 10px;font:12px/1.7 Arial,sans-serif;color:#3d4545;border-bottom:1px solid rgba(182,165,140,.45)}
+#ep-metiers .em-job:last-child{border-bottom:0}
+#ep-metiers .em-job strong{color:#234455;font-weight:bold}
+#ep-metiers .em-empty{font:italic 11px Arial,sans-serif;color:#8b8579;padding:5px 10px}
+#ep-metiers .em-footer{text-align:center;padding:18px 5px 8px;font:9px Arial,sans-serif;letter-spacing:3px;color:#dfb77d}
+@media(max-width:600px){#ep-metiers .em-banner-title{font-size:21px;letter-spacing:4px}#ep-metiers .em-banner-sub{font-size:8px;letter-spacing:2px}#ep-metiers .em-intro{padding:15px}#ep-metiers .em-section-content{padding:12px}}
