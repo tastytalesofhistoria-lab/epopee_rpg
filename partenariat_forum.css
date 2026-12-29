@@ -1,0 +1,26 @@
+/*demande de partenariat*/
+#ep-partner{width:100%;max-width:660px;margin:20px auto;padding:10px;background:#263b46;border:1px solid #a76635;box-sizing:border-box;color:#3d4545;font-family:Arial,sans-serif;font-size:12px;line-height:1.7}
+#ep-partner *{box-sizing:border-box}
+#ep-partner .ep-head{padding:30px 15px;text-align:center;background:#142b37;border:1px solid #a76635;outline:1px solid #a76635;outline-offset:-7px}
+#ep-partner .ep-title{font-family:Georgia,serif;font-size:27px;font-weight:bold;letter-spacing:5px;text-transform:uppercase;color:#e4dfd2}
+#ep-partner .ep-subtitle{margin-top:6px;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#dfb77d}
+#ep-partner .ep-intro{margin-top:10px;padding:20px 24px;background:#e4dfd2;color:#3d4545}
+#ep-partner .ep-intro h3{margin:0 0 8px;color:#234455;font-family:Georgia,serif;font-size:15px;letter-spacing:3px;text-transform:uppercase}
+#ep-partner .ep-intro p{margin:0;text-align:justify}
+#ep-partner .ep-section{margin-top:10px;background:#e4dfd2}
+#ep-partner .ep-section-title{padding:12px 18px;background:#234455;border-bottom:1px solid #a76635;color:#dfb77d;font-family:Georgia,serif;font-size:14px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+#ep-partner .ep-content{padding:17px 19px;background:#e4dfd2}
+#ep-partner .ep-field{padding:9px 0;border-bottom:1px solid #d3d0c4}
+#ep-partner .ep-field:last-child{border-bottom:0}
+#ep-partner .ep-label{display:block;margin-bottom:4px;color:#a76635;font-size:10px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}
+#ep-partner .ep-answer{min-height:22px;color:#3d4545}
+#ep-partner .ep-placeholder{color:#77786f;font-style:italic}
+#ep-partner .ep-rules{margin-top:10px;padding:18px 20px;background:#e4dfd2;color:#3d4545}
+#ep-partner .ep-rules-title{margin-bottom:10px;color:#234455;font-family:Georgia,serif;font-size:15px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+#ep-partner .ep-rules ul{margin:8px 0;padding-left:19px}
+#ep-partner .ep-rules li{margin:6px 0}
+#ep-partner .ep-rules strong{color:#a76635}
+#ep-partner .ep-note{margin-top:13px;padding:12px 15px;background:#d3d0c4;border-left:3px solid #a76635;text-align:justify;color:#3d4545}
+#ep-partner .ep-end{padding:20px 10px 12px;text-align:center;color:#dfb77d;font-family:Georgia,serif;font-style:italic;letter-spacing:1px}
+@media(max-width:480px){#ep-partner .ep-title{font-size:20px;letter-spacing:3px}#ep-partner .ep-intro,#ep-partner .ep-content,#ep-partner .ep-rules{padding:14px}}
+
