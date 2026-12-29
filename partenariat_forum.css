@@ -26,17 +26,15 @@
 
 
 /* BOUTONS PARTENARIAT EPOPEE */
-#ep-bouton-50,#ep-bouton-100{width:100%;max-width:660px;margin:20px auto;padding:10px;background:#263b46;border:1px solid #a76635;box-sizing:border-box;color:#3d4545;font-family:Arial,sans-serif;font-size:12px;line-height:1.7}
-#ep-bouton-50 *,#ep-bouton-100 *{box-sizing:border-box}
-#ep-bouton-50 .ep-head,#ep-bouton-100 .ep-head{padding:25px 15px;text-align:center;background:#142b37;border:1px solid #a76635;outline:1px solid #a76635;outline-offset:-7px}
-#ep-bouton-50 .ep-title,#ep-bouton-100 .ep-title{font-family:Georgia,serif;font-size:24px;font-weight:bold;letter-spacing:4px;text-transform:uppercase;color:#e4dfd2}
-#ep-bouton-50 .ep-subtitle,#ep-bouton-100 .ep-subtitle{margin-top:6px;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#dfb77d}
-#ep-bouton-50 .ep-content,#ep-bouton-100 .ep-content{margin-top:10px;padding:22px;background:#e4dfd2;text-align:center}
-#ep-bouton-50 .ep-preview,#ep-bouton-100 .ep-preview{margin:0 auto 15px}
-#ep-bouton-50 .ep-preview img{width:50px;height:50px;object-fit:contain}
-#ep-bouton-50 .ep-preview-100 img{width:100px;height:35px;object-fit:contain}
-#ep-bouton-50 .ep-label,#ep-bouton-100 .ep-label{margin-bottom:10px;color:#234455;font-family:Georgia,serif;font-size:14px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
-#ep-bouton-50 .ep-code,#ep-bouton-100 .ep-code{padding:12px;background:#142b37;border:1px solid #a76635;color:#e4dfd2;text-align:left;font-family:monospace;font-size:10px;overflow-wrap:anywhere;line-height:1.6}
-#ep-bouton-50 .ep-end,#ep-bouton-100 .ep-end{padding:16px 10px 8px;text-align:center;color:#dfb77d;font-family:Georgia,serif;font-style:italic;letter-spacing:1px}
-
-
+#ep-boutons{width:100%;max-width:660px;margin:20px auto;padding:10px;background:#263b46;border:1px solid #a76635;box-sizing:border-box;color:#3d4545;font-family:Arial,sans-serif;font-size:12px;line-height:1.7}
+#ep-boutons *{box-sizing:border-box}
+#ep-boutons .ep-head{padding:25px 15px;text-align:center;background:#142b37;border:1px solid #a76635;outline:1px solid #a76635;outline-offset:-7px}
+#ep-boutons .ep-title{font-family:Georgia,serif;font-size:24px;font-weight:bold;letter-spacing:4px;text-transform:uppercase;color:#e4dfd2}
+#ep-boutons .ep-subtitle{margin-top:6px;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#dfb77d}
+#ep-boutons .ep-content{margin-top:10px;padding:22px;background:#e4dfd2;text-align:center}
+#ep-boutons .ep-preview{margin:0 auto 15px}
+#ep-boutons .ep-preview-50 img{width:50px;height:50px;object-fit:contain}
+#ep-boutons .ep-preview-100 img{width:100px;height:35px;object-fit:contain}
+#ep-boutons .ep-label{margin-bottom:10px;color:#234455;font-family:Georgia,serif;font-size:14px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+#ep-boutons .ep-code{padding:12px;background:#142b37;border:1px solid #a76635;color:#e4dfd2;text-align:left;font-family:monospace;font-size:10px;overflow-wrap:anywhere;line-height:1.6}
+#ep-boutons .ep-end{padding:16px 10px 8px;text-align:center;color:#dfb77d;font-family:Georgia,serif;font-style:italic;letter-spacing:1px}
