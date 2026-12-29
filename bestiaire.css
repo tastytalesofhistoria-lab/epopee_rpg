@@ -1,0 +1,60 @@
+/*base*/
+
+/*grec*/
+
+#ep-bestiaire{width:100%;max-width:1000px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
+#ep-bestiaire *{box-sizing:border-box}
+#ep-bestiaire .be-banner{height:115px;background:linear-gradient(180deg,rgba(20,43,55,.15),rgba(20,43,55,.9)),url('') center 50%/cover;border:1px solid #a76635;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+#ep-bestiaire .be-banner-title{font:normal 29px Cinzel,Georgia,serif;letter-spacing:7px;color:#e4dfd2}
+#ep-bestiaire .be-banner-sub{font:9px Arial,sans-serif;letter-spacing:4px;color:#dfb77d;margin-top:8px}
+#ep-bestiaire .be-intro{background:#e4dfd2;padding:20px 25px;margin-top:10px;border:1px solid #a76635}
+#ep-bestiaire .be-intro-title{font:normal 17px Cinzel,Georgia,serif;letter-spacing:3px;color:#234455;margin-bottom:10px}
+#ep-bestiaire .be-intro-text{font:12px/1.8 Arial,sans-serif;color:#3d4545;text-align:justify}
+#ep-bestiaire .be-notice{margin-top:12px;padding:12px 15px;background:#d3d0c4;border-left:3px solid #a76635;font:11px/1.7 Arial,sans-serif;color:#3d4545}
+#ep-bestiaire .be-notice strong{color:#234455}
+#ep-bestiaire .be-section{margin-top:10px;background:#e4dfd2;border:1px solid #a76635}
+#ep-bestiaire .be-section-title{padding:13px 18px;background:#234455;color:#dfb77d;font:normal 15px Cinzel,Georgia,serif;letter-spacing:3px}
+#ep-bestiaire .be-section-desc{padding:12px 18px 5px;font:italic 11px/1.7 Arial,sans-serif;color:#59605d}
+#ep-bestiaire .be-section-content{padding:10px 20px 15px}
+#ep-bestiaire .be-entry{padding:10px;font:12px/1.7 Arial,sans-serif;color:#3d4545;border-bottom:1px solid rgba(182,165,140,.45)}
+#ep-bestiaire .be-entry:last-child{border-bottom:0}
+#ep-bestiaire .be-entry strong{color:#234455;font-size:12px}
+#ep-bestiaire .be-entry em{color:#a76635;font-style:normal;font-weight:bold}
+#ep-bestiaire .be-entry:hover{background:rgba(182,165,140,.18)}
+#ep-bestiaire .be-description{display:block;margin-top:3px;color:#59605d;font-size:11px;line-height:1.7}
+#ep-bestiaire .be-proposal{margin-top:10px;padding:17px 20px;background:#d3d0c4;border:1px solid #a76635;text-align:center}
+#ep-bestiaire .be-proposal-title{font:normal 14px Cinzel,Georgia,serif;letter-spacing:2px;color:#234455;margin-bottom:8px}
+#ep-bestiaire .be-proposal-text{font:11px/1.8 Arial,sans-serif;color:#3d4545}
+#ep-bestiaire .be-proposal-symbol{font-size:17px;color:#a76635;margin-bottom:5px}
+#ep-bestiaire .be-footer{text-align:center;padding:18px 5px 8px;font:9px Arial,sans-serif;letter-spacing:3px;color:#dfb77d}
+@media(max-width:600px){#ep-bestiaire .be-banner-title{font-size:21px;letter-spacing:4px}#ep-bestiaire .be-banner-sub{font-size:8px;letter-spacing:2px}#ep-bestiaire .be-intro{padding:15px}#ep-bestiaire .be-section-content{padding:10px 12px}#ep-bestiaire .be-section-title{font-size:13px;letter-spacing:2px}#ep-bestiaire .be-proposal{padding:14px}}
+
+
+/*nordique*/
+
+#ep-bestiaire-nordique{width:100%;max-width:1000px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
+#ep-bestiaire-nordique *{box-sizing:border-box}
+#ep-bestiaire-nordique .be-banner{height:115px;background:linear-gradient(180deg,rgba(20,43,55,.15),rgba(20,43,55,.9)),url('') center 50%/cover;border:1px solid #a76635;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+#ep-bestiaire-nordique .be-banner-title{font:normal 29px Cinzel,Georgia,serif;letter-spacing:7px;color:#e4dfd2}
+#ep-bestiaire-nordique .be-banner-sub{font:9px Arial,sans-serif;letter-spacing:4px;color:#dfb77d;margin-top:8px}
+#ep-bestiaire-nordique .be-intro{background:#e4dfd2;padding:20px 25px;margin-top:10px;border:1px solid #a76635}
+#ep-bestiaire-nordique .be-intro-title{font:normal 17px Cinzel,Georgia,serif;letter-spacing:3px;color:#234455;margin-bottom:10px}
+#ep-bestiaire-nordique .be-intro-text{font:12px/1.8 Arial,sans-serif;color:#3d4545;text-align:justify}
+#ep-bestiaire-nordique .be-notice{margin-top:12px;padding:12px 15px;background:#d3d0c4;border-left:3px solid #a76635;font:11px/1.7 Arial,sans-serif;color:#3d4545}
+#ep-bestiaire-nordique .be-notice strong{color:#234455}
+#ep-bestiaire-nordique .be-section{margin-top:10px;background:#e4dfd2;border:1px solid #a76635}
+#ep-bestiaire-nordique .be-section-title{padding:13px 18px;background:#234455;color:#dfb77d;font:normal 15px Cinzel,Georgia,serif;letter-spacing:3px}
+#ep-bestiaire-nordique .be-section-desc{padding:12px 18px 5px;font:italic 11px/1.7 Arial,sans-serif;color:#59605d}
+#ep-bestiaire-nordique .be-section-content{padding:10px 20px 15px}
+#ep-bestiaire-nordique .be-entry{padding:10px;font:12px/1.7 Arial,sans-serif;color:#3d4545;border-bottom:1px solid rgba(182,165,140,.45)}
+#ep-bestiaire-nordique .be-entry:last-child{border-bottom:0}
+#ep-bestiaire-nordique .be-entry strong{color:#234455;font-size:12px}
+#ep-bestiaire-nordique .be-entry em{color:#a76635;font-style:normal;font-weight:bold}
+#ep-bestiaire-nordique .be-entry:hover{background:rgba(182,165,140,.18)}
+#ep-bestiaire-nordique .be-description{display:block;margin-top:3px;color:#59605d;font-size:11px;line-height:1.7}
+#ep-bestiaire-nordique .be-proposal{margin-top:10px;padding:17px 20px;background:#d3d0c4;border:1px solid #a76635;text-align:center}
+#ep-bestiaire-nordique .be-proposal-title{font:normal 14px Cinzel,Georgia,serif;letter-spacing:2px;color:#234455;margin-bottom:8px}
+#ep-bestiaire-nordique .be-proposal-text{font:11px/1.8 Arial,sans-serif;color:#3d4545}
+#ep-bestiaire-nordique .be-proposal-symbol{font-size:17px;color:#a76635;margin-bottom:5px}
+#ep-bestiaire-nordique .be-footer{text-align:center;padding:18px 5px 8px;font:9px Arial,sans-serif;letter-spacing:3px;color:#dfb77d}
+@media(max-width:600px){#ep-bestiaire-nordique .be-banner-title{font-size:21px;letter-spacing:4px}#ep-bestiaire-nordique .be-banner-sub{font-size:8px;letter-spacing:2px}#ep-bestiaire-nordique .be-intro{padding:15px}#ep-bestiaire-nordique .be-section-content{padding:10px 12px}#ep-bestiaire-nordique .be-section-title{font-size:13px;letter-spacing:2px}#ep-bestiaire-nordique .be-proposal{padding:14px}}
