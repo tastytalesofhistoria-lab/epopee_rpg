@@ -83,7 +83,7 @@
 .ep-category.cat-agora .sujetmess,.ep-category.cat-agora .descrpfo,.ep-category.cat-agora .forum_lastpost{display:none!important;}
 
 /* FICHE MEMBRE AGORA */
-.ep-category.cat-agora .agora-mini-info{display:flex!important;align-items:center;justify-content:space-between;gap:6px;width:100%;height:50px;min-height:38px;max-height:38px;margin-top:6px;padding:3px 6px;box-sizing:border-box;overflow:hidden;background:linear-gradient(145deg,#eeece2 0%,#e1ded1 100%);border:1px solid #c9c1ad;border-radius:5px;box-shadow:0 1px 3px rgba(20,43,55,.09),inset 0 1px 0 rgba(255,255,255,.7);}
+.ep-category.cat-agora .agora-mini-info{display:flex!important;align-items:center;justify-content:space-between;gap:6px;width:100%;height:50px;min-height:50px;max-height:50px;margin-top:6px;padding:3px 6px;box-sizing:border-box;overflow:hidden;background:linear-gradient(145deg,#eeece2 0%,#e1ded1 100%);border:1px solid #c9c1ad;border-radius:5px;box-shadow:0 1px 3px rgba(20,43,55,.09),inset 0 1px 0 rgba(255,255,255,.7);}
 .ep-category.cat-agora .agora-user{display:flex;align-items:center;gap:6px;flex:1;min-width:0;overflow:hidden;}
 .ep-category.cat-agora .agora-user-avatar{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:28px;height:28px;overflow:hidden;border:1px solid #b18b58;border-radius:50%;background:#263b46;box-shadow:0 1px 2px rgba(20,43,55,.16);}
 .ep-category.cat-agora .agora-user-avatar img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;}
