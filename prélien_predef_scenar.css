@@ -45,3 +45,32 @@
 #ep-scenarios .eps-notice span{display:block;margin-bottom:5px;color:#234455;font:normal 12px Cinzel,Georgia,serif;letter-spacing:2px}
 #ep-scenarios .eps-footer{padding:20px 5px 8px;text-align:center;color:#dfb77d;font:9px Arial,sans-serif;letter-spacing:3px}
 @media(max-width:520px){#ep-scenarios .eps-title{font-size:21px;letter-spacing:4px}#ep-scenarios .eps-intro{padding:16px}#ep-scenarios .eps-text{padding:13px 15px}#ep-scenarios .eps-heading{font-size:11px;letter-spacing:1.5px}}
+
+/*fiche scenario*/
+
+/* EPOPEE - FICHE SCENARIO */
+.ep-scenario{width:100%;max-width:760px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
+.ep-scenario *{box-sizing:border-box}
+.ep-scenario .esc-top{display:grid;grid-template-columns:230px minmax(0,1fr);gap:10px;align-items:stretch}
+.ep-scenario .esc-portrait{position:relative;min-height:350px;overflow:hidden;background:#142b37;border:1px solid #a76635}
+.ep-scenario .esc-portrait img{display:block;width:100%;height:100%;min-height:350px;object-fit:cover;object-position:center}
+.ep-scenario .esc-portrait-label{position:absolute;bottom:0;left:0;width:100%;padding:10px;background:rgba(20,43,55,.88);border-top:1px solid #a76635;text-align:center;color:#dfb77d;font:8px Arial,sans-serif;letter-spacing:2px}
+.ep-scenario .esc-identity{padding:22px 20px;background:#e4dfd2;border:1px solid #a76635;color:#3d4545}
+.ep-scenario .esc-eyebrow{font:8px Arial,sans-serif;letter-spacing:2px;color:#a76635}
+.ep-scenario .esc-name{margin-top:13px;font:normal 27px Cinzel,Georgia,serif;letter-spacing:3px;color:#234455;overflow-wrap:anywhere}
+.ep-scenario .esc-subtitle{margin-top:7px;font:italic 11px Georgia,serif;color:#8b7964}
+.ep-scenario .esc-separator{height:1px;margin:17px 0;background:#b6a58c}
+.ep-scenario .esc-data{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 12px}
+.ep-scenario .esc-data div{font:11px/1.5 Arial,sans-serif;color:#3d4545}
+.ep-scenario .esc-data span,.ep-scenario .esc-availability span{display:block;margin-bottom:3px;color:#a76635;font:8px Arial,sans-serif;letter-spacing:1.5px}
+.ep-scenario .esc-availability{margin-top:18px;padding-top:12px;border-top:1px solid #b6a58c;font:11px Arial,sans-serif}
+.ep-scenario .esc-section{margin-top:10px;background:#e4dfd2;border:1px solid #a76635}
+.ep-scenario .esc-heading{display:flex;align-items:center;gap:12px;padding:13px 18px;background:#234455;color:#dfb77d;font:normal 13px Cinzel,Georgia,serif;letter-spacing:2px}
+.ep-scenario .esc-heading span{display:flex;align-items:center;justify-content:center;width:27px;height:27px;min-width:27px;border:1px solid #a76635;color:#dfb77d;font:10px Georgia,serif;letter-spacing:0}
+.ep-scenario .esc-content{padding:17px 20px;color:#3d4545;font:12px/1.8 Arial,sans-serif;text-align:justify}
+.ep-scenario .esc-content ul{margin:0;padding-left:18px}
+.ep-scenario .esc-content li{padding-left:4px;margin:5px 0}
+.ep-scenario .esc-bottom{margin-top:10px;padding:20px 22px;background:#142b37;border:1px solid #a76635;color:#e4dfd2;font:11px/1.8 Arial,sans-serif;text-align:center}
+.ep-scenario .esc-bottom-title{margin-bottom:10px;color:#dfb77d;font:normal 14px Cinzel,Georgia,serif;letter-spacing:2px}
+.ep-scenario .esc-signature{margin-top:17px;padding-top:12px;border-top:1px solid #a76635;color:#dfb77d;font:8px Arial,sans-serif;letter-spacing:3px}
+@media(max-width:560px){.ep-scenario .esc-top{grid-template-columns:1fr}.ep-scenario .esc-portrait{min-height:300px;height:350px}.ep-scenario .esc-portrait img{height:350px;min-height:350px}.ep-scenario .esc-identity{padding:18px}.ep-scenario .esc-name{font-size:23px}.ep-scenario .esc-content{padding:14px 15px}}
