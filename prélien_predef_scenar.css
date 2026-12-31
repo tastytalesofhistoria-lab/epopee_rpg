@@ -76,7 +76,25 @@
 @media(max-width:560px){.ep-scenario .esc-top{grid-template-columns:1fr}.ep-scenario .esc-portrait{min-height:300px;height:350px}.ep-scenario .esc-portrait img{height:350px;min-height:350px}.ep-scenario .esc-identity{padding:18px}.ep-scenario .esc-name{font-size:23px}.ep-scenario .esc-content{padding:14px 15px}}
 
 /*prédéfini*/
-
+/* EPOPEE - GUIDE PREDEFINIS */
+#ep-predef-guide{width:100%;max-width:720px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
+#ep-predef-guide *{box-sizing:border-box}
+#ep-predef-guide .epg-banner{padding:25px 15px;text-align:center;background:linear-gradient(180deg,#263b46,#142b37);border:1px solid #a76635}
+#ep-predef-guide .epg-kicker{font:8px Arial,sans-serif;letter-spacing:3px;color:#dfb77d}
+#ep-predef-guide .epg-title{margin-top:12px;font:normal 27px Cinzel,Georgia,serif;letter-spacing:4px;color:#e4dfd2}
+#ep-predef-guide .epg-subtitle{margin-top:8px;font:9px Arial,sans-serif;letter-spacing:2px;color:#dfb77d}
+#ep-predef-guide .epg-intro{margin-top:10px;padding:20px;background:#e4dfd2;color:#3d4545;font:12px/1.8 Arial,sans-serif;text-align:justify}
+#ep-predef-guide .epg-intro strong{color:#234455}
+#ep-predef-guide .epg-continuity{margin-top:10px;padding:22px;background:#70472f;border:1px solid #c18b57;border-left:5px solid #dfb77d;color:#f1e7d6;font:12px/1.85 Arial,sans-serif;text-align:justify}
+#ep-predef-guide .epg-continuity-title{margin-bottom:12px;text-align:center;color:#f0c98e;font:normal 15px Cinzel,Georgia,serif;letter-spacing:2px}
+#ep-predef-guide .epg-continuity strong{color:#f0c98e}
+#ep-predef-guide .epg-section{margin-top:10px;padding:18px 20px;background:#e4dfd2;color:#3d4545;font:12px/1.8 Arial,sans-serif;text-align:justify}
+#ep-predef-guide .epg-heading{margin-bottom:10px;padding-bottom:9px;border-bottom:1px solid #b6a58c;color:#234455;font:normal 14px Cinzel,Georgia,serif;letter-spacing:2px}
+#ep-predef-guide .epg-section ul{margin:0;padding-left:18px}
+#ep-predef-guide .epg-section li{margin:5px 0;padding-left:3px}
+#ep-predef-guide .epg-section strong{color:#a76635}
+#ep-predef-guide .epg-footer{padding:20px 5px 8px;text-align:center;color:#dfb77d;font:9px Arial,sans-serif;letter-spacing:3px}
+@media(max-width:560px){#ep-predef-guide .epg-title{font-size:21px;letter-spacing:3px}#ep-predef-guide .epg-intro,#ep-predef-guide .epg-section{padding:15px}#ep-predef-guide .epg-continuity{padding:17px}}
 /* EPOPEE - PREDEFINIS */
 .ep-predef{width:100%;max-width:760px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
 .ep-predef *{box-sizing:border-box}
