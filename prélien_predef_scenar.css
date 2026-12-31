@@ -28,3 +28,20 @@
 .ep-preliens .epl-footer{display:flex;justify-content:flex-end;margin-top:12px}
 .ep-preliens .epl-footer span{padding:5px 9px;border:1px solid #a76635;color:#a76635;font:8px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
 @media(max-width:480px){.ep-preliens{padding:5px}.ep-preliens .epl-head{padding:13px}.ep-preliens .epl-content{padding:13px}.ep-preliens .epl-title{font-size:18px}.ep-preliens .epl-infos{gap:8px}}
+
+/*scenario*/
+#ep-scenarios{width:100%;max-width:760px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
+#ep-scenarios *{box-sizing:border-box}
+#ep-scenarios .eps-banner{padding:30px 15px;text-align:center;border:1px solid #a76635;background:linear-gradient(180deg,#263b46,#142b37)}
+#ep-scenarios .eps-title{font:normal 28px Cinzel,Georgia,serif;letter-spacing:6px;color:#e4dfd2}
+#ep-scenarios .eps-subtitle{margin-top:9px;font:9px Arial,sans-serif;letter-spacing:3px;color:#dfb77d}
+#ep-scenarios .eps-intro{margin-top:10px;padding:22px 25px;background:#e4dfd2;border:1px solid #a76635;color:#3d4545;font:12px/1.8 Arial,sans-serif;text-align:justify}
+#ep-scenarios .eps-intro-title{text-align:center;margin-bottom:12px;color:#234455;font:normal 17px Cinzel,Georgia,serif;letter-spacing:3px}
+#ep-scenarios .eps-section{margin-top:10px;background:#e4dfd2;border:1px solid #a76635}
+#ep-scenarios .eps-heading{display:flex;align-items:center;gap:12px;padding:13px 18px;background:#234455;color:#dfb77d;font:normal 13px Cinzel,Georgia,serif;letter-spacing:2px}
+#ep-scenarios .eps-heading span{width:27px;height:27px;min-width:27px;display:flex;align-items:center;justify-content:center;border:1px solid #a76635;color:#dfb77d;font:10px Georgia,serif;letter-spacing:0}
+#ep-scenarios .eps-text{padding:16px 20px;color:#3d4545;font:12px/1.8 Arial,sans-serif;text-align:justify}
+#ep-scenarios .eps-notice{margin-top:10px;padding:16px 20px;background:#d3d0c4;border-left:3px solid #a76635;color:#3d4545;font:11px/1.8 Arial,sans-serif;text-align:justify}
+#ep-scenarios .eps-notice span{display:block;margin-bottom:5px;color:#234455;font:normal 12px Cinzel,Georgia,serif;letter-spacing:2px}
+#ep-scenarios .eps-footer{padding:20px 5px 8px;text-align:center;color:#dfb77d;font:9px Arial,sans-serif;letter-spacing:3px}
+@media(max-width:520px){#ep-scenarios .eps-title{font-size:21px;letter-spacing:4px}#ep-scenarios .eps-intro{padding:16px}#ep-scenarios .eps-text{padding:13px 15px}#ep-scenarios .eps-heading{font-size:11px;letter-spacing:1.5px}}
