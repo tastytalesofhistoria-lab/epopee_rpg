@@ -1,4 +1,4 @@
-/*pré lien*/
+/*pré lien info*/
 #ep-preliens-guide{width:100%;max-width:760px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
 #ep-preliens-guide *{box-sizing:border-box}
 #ep-preliens-guide .eplg-banner{padding:27px 15px;text-align:center;border:1px solid #a76635;background:linear-gradient(180deg,#263b46,#142b37)}
@@ -11,3 +11,20 @@
 #ep-preliens-guide .eplg-text{padding:15px 19px;color:#3d4545;font:12px/1.8 Arial,sans-serif;text-align:justify}
 #ep-preliens-guide .eplg-footer{padding:19px 5px 8px;text-align:center;color:#dfb77d;font:9px Arial,sans-serif;letter-spacing:3px}
 @media(max-width:520px){#ep-preliens-guide .eplg-title{font-size:21px;letter-spacing:4px}#ep-preliens-guide .eplg-intro{padding:15px}#ep-preliens-guide .eplg-text{padding:13px 15px}#ep-preliens-guide .eplg-heading{font-size:11px;letter-spacing:1.5px}}
+
+/* EPOPEE - fiche PRELIENS */
+.ep-preliens{width:100%;max-width:620px;margin:15px auto;padding:7px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
+.ep-preliens *{box-sizing:border-box}
+.ep-preliens .epl-card{background:#e4dfd2;border:1px solid #a76635}
+.ep-preliens .epl-head{padding:16px 18px;background:#234455;border-bottom:1px solid #a76635}
+.ep-preliens .epl-title{font:normal 21px Cinzel,Georgia,serif;letter-spacing:3px;color:#e4dfd2}
+.ep-preliens .epl-subtitle{margin-top:6px;font:9px Arial,sans-serif;letter-spacing:2px;color:#dfb77d;text-transform:uppercase}
+.ep-preliens .epl-content{padding:15px 18px;color:#3d4545}
+.ep-preliens .epl-infos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 16px}
+.ep-preliens .epl-infos div{font:12px/1.5 Arial,sans-serif;color:#3d4545}
+.ep-preliens .epl-infos span,.ep-preliens .epl-link>span{display:block;margin-bottom:3px;font:9px Arial,sans-serif;letter-spacing:1.5px;color:#a76635;text-transform:uppercase}
+.ep-preliens .epl-link{margin-top:14px;padding-top:12px;border-top:1px solid #b6a58c;font:11px/1.7 Arial,sans-serif;text-align:justify}
+.ep-preliens .epl-link>span{font-weight:bold;margin-bottom:6px;color:#234455}
+.ep-preliens .epl-footer{display:flex;justify-content:flex-end;margin-top:12px}
+.ep-preliens .epl-footer span{padding:5px 9px;border:1px solid #a76635;color:#a76635;font:8px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+@media(max-width:480px){.ep-preliens{padding:5px}.ep-preliens .epl-head{padding:13px}.ep-preliens .epl-content{padding:13px}.ep-preliens .epl-title{font-size:18px}.ep-preliens .epl-infos{gap:8px}}
