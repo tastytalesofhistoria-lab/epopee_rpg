@@ -1,0 +1,32 @@
+
+/* ÉPOPÉE · Organisation des catégories ModernBB */
+.forabg.ep-grid .topiclist.forums{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px!important}
+.forabg.ep-grid .topiclist.forums>.row{display:block!important;width:auto!important;min-width:0;margin:0!important;padding:0!important}
+.forabg.ep-grid .topiclist.forums>.row dl.icon{display:block!important;min-height:100%;margin:0!important;padding:16px!important;background-image:none!important}
+.forabg.ep-grid .topiclist.forums>.row .dterm{display:block!important;width:100%!important;float:none!important;margin:0!important}
+.forabg.ep-grid .topiclist.forums>.row .topics,.forabg.ep-grid .topiclist.forums>.row .posts,.forabg.ep-grid .topiclist.forums>.row .lastpost{display:block!important;width:100%!important;float:none!important;margin:8px 0 0!important;text-align:left!important}
+.forabg.ep-grid .topiclist.forums>.row .lastpost{padding-top:8px;border-top:1px solid #a76635}
+.forabg.ep-grid .topiclist.forums>.row .lastpost-avatar{display:none!important}
+.forabg.ep-grid .topiclist.forums>.row .lastpost-infos{display:block!important}
+.forabg.ep-grid .topiclist.forums>.row .forumtitle{display:inline-block;margin-bottom:6px}
+.forabg.ep-grid .topiclist.forums>.row .dterm br{display:none}
+.forabg.ep-grid .topiclist.forums>.row .dterm .hierarchy{margin:0 0 6px}
+.forabg.ep-grid.ep-staff .topiclist.forums,.forabg.ep-grid.ep-agora .topiclist.forums{grid-template-columns:repeat(3,minmax(0,1fr))}
+.forabg.ep-grid.ep-admin .topiclist.forums{grid-template-columns:repeat(6,minmax(0,1fr))}
+.forabg.ep-grid.ep-admin .topiclist.forums>.row{grid-column:span 2}
+.forabg.ep-grid.ep-admin .topiclist.forums>.row.ep-correspondances{grid-column:span 4}
+.forabg.ep-grid.ep-admin .topiclist.forums>.row.ep-invites{grid-column:span 2}
+.forabg.ep-grid.ep-admin .topiclist.forums>.row.ep-annonces{grid-column:1/-1}
+.forabg.ep-grid.ep-gestion .topiclist.forums{grid-template-columns:repeat(2,minmax(0,1fr))}
+.forabg.ep-grid.ep-gestion .topiclist.forums>.row.ep-intendance,.forabg.ep-grid.ep-gestion .topiclist.forums>.row.ep-peregrinations{grid-column:1/-1}
+.forabg.ep-grid.ep-epopee .topiclist.forums{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){
+.forabg.ep-grid.ep-staff .topiclist.forums,.forabg.ep-grid.ep-agora .topiclist.forums{grid-template-columns:repeat(2,minmax(0,1fr))}
+.forabg.ep-grid.ep-admin .topiclist.forums{grid-template-columns:repeat(2,minmax(0,1fr))}
+.forabg.ep-grid.ep-admin .topiclist.forums>.row,.forabg.ep-grid.ep-admin .topiclist.forums>.row.ep-correspondances,.forabg.ep-grid.ep-admin .topiclist.forums>.row.ep-invites{grid-column:span 1}
+.forabg.ep-grid.ep-admin .topiclist.forums>.row.ep-annonces,.forabg.ep-grid.ep-gestion .topiclist.forums>.row.ep-intendance,.forabg.ep-grid.ep-gestion .topiclist.forums>.row.ep-peregrinations{grid-column:1/-1}
+}
+@media(max-width:480px){
+.forabg.ep-grid .topiclist.forums{grid-template-columns:1fr!important}
+.forabg.ep-grid .topiclist.forums>.row{grid-column:1/-1!important}
+}
