@@ -74,3 +74,37 @@
 .ep-scenario .esc-bottom-title{margin-bottom:10px;color:#dfb77d;font:normal 14px Cinzel,Georgia,serif;letter-spacing:2px}
 .ep-scenario .esc-signature{margin-top:17px;padding-top:12px;border-top:1px solid #a76635;color:#dfb77d;font:8px Arial,sans-serif;letter-spacing:3px}
 @media(max-width:560px){.ep-scenario .esc-top{grid-template-columns:1fr}.ep-scenario .esc-portrait{min-height:300px;height:350px}.ep-scenario .esc-portrait img{height:350px;min-height:350px}.ep-scenario .esc-identity{padding:18px}.ep-scenario .esc-name{font-size:23px}.ep-scenario .esc-content{padding:14px 15px}}
+
+/*prédéfini*/
+
+/* EPOPEE - PREDEFINIS */
+.ep-predef{width:100%;max-width:760px;margin:20px auto;padding:10px;box-sizing:border-box;background:#263b46;border:1px solid #a76635;color:#e4dfd2;font-family:Georgia,serif}
+.ep-predef *{box-sizing:border-box}
+.ep-predef .epf-banner{padding:27px 15px;text-align:center;background:linear-gradient(180deg,#263b46,#142b37);border:1px solid #a76635}
+.ep-predef .epf-kicker{font:8px Arial,sans-serif;letter-spacing:3px;color:#dfb77d}
+.ep-predef .epf-name{margin-top:12px;font:normal 29px Cinzel,Georgia,serif;letter-spacing:5px;color:#e4dfd2}
+.ep-predef .epf-title{margin-top:8px;font:9px Arial,sans-serif;letter-spacing:2px;color:#dfb77d}
+.ep-predef .epf-top{display:grid;grid-template-columns:230px minmax(0,1fr);gap:10px;margin-top:10px}
+.ep-predef .epf-portrait{position:relative;min-height:330px;overflow:hidden;background:#142b37;border:1px solid #a76635}
+.ep-predef .epf-portrait img{display:block;width:100%;height:100%;min-height:330px;object-fit:cover;object-position:center}
+.ep-predef .epf-portrait-label{position:absolute;bottom:0;left:0;width:100%;padding:10px;background:rgba(20,43,55,.9);border-top:1px solid #a76635;text-align:center;color:#dfb77d;font:8px Arial,sans-serif;letter-spacing:2px}
+.ep-predef .epf-identity{padding:18px;background:#e4dfd2;border:1px solid #a76635}
+.ep-predef .epf-heading{font:normal 14px Cinzel,Georgia,serif;letter-spacing:2px;color:#dfb77d}
+.ep-predef .epf-identity .epf-heading{color:#234455;padding-bottom:12px;border-bottom:1px solid #b6a58c;margin-bottom:14px}
+.ep-predef .epf-data{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}
+.ep-predef .epf-data div{font:11px/1.5 Arial,sans-serif;color:#3d4545}
+.ep-predef .epf-data span{display:block;margin-bottom:3px;color:#a76635;font:8px Arial,sans-serif;letter-spacing:1.5px}
+.ep-predef .epf-ownership{margin-top:10px;padding:20px 22px;background:#70472f;border:1px solid #c18b57;border-left:5px solid #dfb77d;color:#f1e7d6;font:12px/1.85 Arial,sans-serif;text-align:justify}
+.ep-predef .epf-ownership-title{margin-bottom:12px;text-align:center;color:#f0c98e;font:normal 14px Cinzel,Georgia,serif;letter-spacing:2px}
+.ep-predef .epf-section{margin-top:10px;background:#e4dfd2;border:1px solid #a76635}
+.ep-predef .epf-section .epf-heading{display:flex;align-items:center;gap:12px;padding:13px 18px;background:#234455}
+.ep-predef .epf-section .epf-heading span{display:flex;align-items:center;justify-content:center;width:27px;height:27px;min-width:27px;border:1px solid #a76635;color:#dfb77d;font:10px Georgia,serif;letter-spacing:0}
+.ep-predef .epf-content{padding:17px 20px;color:#3d4545;font:12px/1.8 Arial,sans-serif;text-align:justify}
+.ep-predef .epf-content ul{margin:0;padding-left:18px}
+.ep-predef .epf-content li{margin:6px 0;padding-left:4px}
+.ep-predef .epf-content strong{color:#234455}
+.ep-predef .epf-activity{margin-top:10px;padding:19px 22px;background:#d3d0c4;border:1px solid #a76635;border-left:4px solid #a76635;color:#3d4545;font:11px/1.8 Arial,sans-serif;text-align:justify}
+.ep-predef .epf-activity-title{margin-bottom:9px;text-align:center;color:#234455;font:normal 14px Cinzel,Georgia,serif;letter-spacing:2px}
+.ep-predef .epf-activity strong{color:#a76635}
+.ep-predef .epf-footer{padding:20px 5px 8px;text-align:center;color:#dfb77d;font:9px Arial,sans-serif;letter-spacing:3px}
+@media(max-width:560px){.ep-predef .epf-top{grid-template-columns:1fr}.ep-predef .epf-portrait{height:350px;min-height:350px}.ep-predef .epf-portrait img{height:350px;min-height:350px}.ep-predef .epf-name{font-size:22px;letter-spacing:3px}.ep-predef .epf-identity{padding:15px}.ep-predef .epf-content{padding:14px 15px}.ep-predef .epf-ownership{padding:16px}.ep-predef .epf-ownership-title{font-size:12px}}
