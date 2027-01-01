@@ -13,11 +13,20 @@
 .ep-category.is-collapsed>.header{border-bottom:0}
 
 /* EPOPEE - TITRES BLEU NUIT ET OR UNI */
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap{
+	border:0!important;
+	border-bottom:0!important;
+	background:none!important;
+	box-shadow:none!important;
+	text-decoration:none!important;
+}
+
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle,
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:link,
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:visited{
 	display:inline-block!important;
 	position:relative!important;
+	padding:0!important;
 	color:#142b37!important;
 	-webkit-text-fill-color:#142b37!important;
 	text-decoration:none!important;
@@ -26,7 +35,7 @@
 	border-bottom:0!important;
 	outline:0!important;
 	box-shadow:none!important;
-	background:none!important;
+	background:transparent!important;
 	background-image:none!important;
 	text-shadow:none!important;
 	text-transform:uppercase;
@@ -37,7 +46,8 @@
 
 /* OR UNI AU SURVOL */
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:hover,
-.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:focus{
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:focus,
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:active{
 	color:#dfb77d!important;
 	-webkit-text-fill-color:#dfb77d!important;
 	text-decoration:none!important;
@@ -46,11 +56,20 @@
 	border-bottom:0!important;
 	outline:0!important;
 	box-shadow:none!important;
-	background:none!important;
+	background:transparent!important;
 	background-image:none!important;
 	text-shadow:0 1px 2px rgba(20,43,55,.25)!important;
 }
 
+/* NEUTRALISATION DU SOULIGNEMENT ET DES ANCIENS EFFETS */
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle::before,
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle::after{
+	content:none!important;
+	display:none!important;
+	background:none!important;
+	border:0!important;
+	box-shadow:none!important;
+}
 
 /* GRILLE DES FORUMS */
 .ep-forum-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px!important;margin:0!important;box-sizing:border-box}
