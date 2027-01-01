@@ -3,8 +3,14 @@
    EPOPEE - INDEX BOX
 ======================================== */
 
-.categories-wrapper{width:100%;max-width:1100px;margin:0 auto;box-sizing:border-box}
-.ep-category{margin:0 0 16px;padding:0;background:#e4dfd2;border:1px solid #a76635;border-radius:7px;overflow:hidden;box-shadow:0 3px 10px rgba(20,43,55,.12)}
+.categories-wrapper{display:flex;flex-direction:column;width:100%;max-width:1100px;margin:0 auto;box-sizing:border-box}
+.ep-category{position:relative;width:100%;margin:0 0 16px;padding:0;background:#e4dfd2;border:1px solid #a76635;border-radius:7px;overflow:hidden;box-shadow:0 3px 10px rgba(20,43,55,.12);box-sizing:border-box}
+.cat-staff{order:1}
+.cat-administration{order:2}
+.cat-gestion{order:3}
+.cat-agora{order:4}
+.cat-ecriture{order:5}
+
 .ep-category>.header{position:relative;display:flex;align-items:center;min-height:76px;padding:14px 22px;background:#263b46;border-bottom:2px solid #a76635;box-sizing:border-box}
 .ep-category .cattitre1{margin:0;color:#dfb77d;font-family:'Cinzel Decorative',serif;font-size:30px;font-weight:bold;line-height:1.2;text-transform:uppercase}
 .ep-category .btn-collapse{position:absolute;right:18px;top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:30px;height:30px;padding:0;border:1px solid #a76635;border-radius:50%;background:#e4dfd2;color:#263b46;font-size:17px;cursor:pointer;box-shadow:0 2px 5px rgba(0,0,0,.15)}
@@ -12,64 +18,16 @@
 .ep-category.is-collapsed .ep-forum-grid{display:none}
 .ep-category.is-collapsed>.header{border-bottom:0}
 
-/* EPOPEE - TITRES BLEU NUIT ET OR UNI */
-.ep-category .ep-forum-card .hierarchy .forum-title-wrap{
-	border:0!important;
-	border-bottom:0!important;
-	background:none!important;
-	box-shadow:none!important;
-	text-decoration:none!important;
-}
-
+/* TITRES DES FORUMS : BLEU NUIT, OR AU SURVOL */
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap{margin:0!important;padding:0!important;border:0!important;border-bottom:0!important;background:none!important;box-shadow:none!important;text-decoration:none!important}
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle,
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:link,
-.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:visited{
-	display:inline-block!important;
-	position:relative!important;
-	padding:0!important;
-	color:#142b37!important;
-	-webkit-text-fill-color:#142b37!important;
-	text-decoration:none!important;
-	text-decoration-line:none!important;
-	border:0!important;
-	border-bottom:0!important;
-	outline:0!important;
-	box-shadow:none!important;
-	background:transparent!important;
-	background-image:none!important;
-	text-shadow:none!important;
-	text-transform:uppercase;
-	letter-spacing:.04em;
-	font-family:'Cinzel',serif;
-	font-weight:700;
-}
-
-/* OR UNI AU SURVOL */
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:visited{display:inline-block!important;position:relative!important;padding:0!important;color:#142b37!important;-webkit-text-fill-color:#142b37!important;text-decoration:none!important;text-decoration-line:none!important;border:0!important;border-bottom:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;background-image:none!important;text-shadow:none!important;text-transform:uppercase;letter-spacing:.04em;font-family:'Cinzel',serif;font-weight:700}
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:hover,
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:focus,
-.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:active{
-	color:#dfb77d!important;
-	-webkit-text-fill-color:#dfb77d!important;
-	text-decoration:none!important;
-	text-decoration-line:none!important;
-	border:0!important;
-	border-bottom:0!important;
-	outline:0!important;
-	box-shadow:none!important;
-	background:transparent!important;
-	background-image:none!important;
-	text-shadow:0 1px 2px rgba(20,43,55,.25)!important;
-}
-
-/* NEUTRALISATION DU SOULIGNEMENT ET DES ANCIENS EFFETS */
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:active{color:#dfb77d!important;-webkit-text-fill-color:#dfb77d!important;text-decoration:none!important;text-decoration-line:none!important;border:0!important;border-bottom:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;background-image:none!important;text-shadow:0 1px 2px rgba(20,43,55,.25)!important}
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle::before,
-.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle::after{
-	content:none!important;
-	display:none!important;
-	background:none!important;
-	border:0!important;
-	box-shadow:none!important;
-}
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle::after{content:none!important;display:none!important;background:none!important;border:0!important;box-shadow:none!important}
 
 /* GRILLE DES FORUMS */
 .ep-forum-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px!important;margin:0!important;box-sizing:border-box}
@@ -120,7 +78,7 @@
 .cat-staff .forum_lastpost>.lastpost-avatar,.cat-staff .forum_lastpost>.lastpost-infos{display:none!important}
 .cat-staff .forum_lastpost .AD_LastPA{display:none}
 
-/* DERNIER POST : ADMINISTRATION ET AUTRES CATÉGORIES */
+/* ADMINISTRATION : DERNIERS MESSAGES CLIQUABLES */
 .cat-administration .staff-lastpost-hover,.cat-gestion .staff-lastpost-hover,.cat-ecriture .staff-lastpost-hover{position:relative;z-index:4;pointer-events:auto}
 .cat-administration .staff-lastpost-infos,.cat-gestion .staff-lastpost-infos,.cat-ecriture .staff-lastpost-infos{position:relative;inset:auto;z-index:5;display:flex;opacity:1;visibility:visible;pointer-events:auto}
 .cat-administration .staff-avatar,.cat-gestion .staff-avatar,.cat-ecriture .staff-avatar{display:none!important}
@@ -149,11 +107,15 @@
 
 /* RÉPARTITION DES CATÉGORIES */
 .cat-staff .ep-forum-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+/* ADMINISTRATION : 3 CARTES, PUIS CORRESPONDANCES + INVITÉS, PUIS ANNONCES */
 .cat-administration .ep-forum-grid{grid-template-columns:repeat(12,minmax(0,1fr))}
 .cat-administration .ep-forum-card{grid-column:span 4}
 .cat-administration .forum-correspondances{grid-column:span 8}
 .cat-administration .forum-invites{grid-column:span 4}
 .cat-administration .forum-annonces{grid-column:1/-1}
+
+/* AUTRES CATÉGORIES */
 .cat-gestion .ep-forum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .cat-gestion .forum-intendance,.cat-gestion .forum-peregrinations{grid-column:1/-1}
 .cat-ecriture .ep-forum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
