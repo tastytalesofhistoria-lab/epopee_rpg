@@ -90,3 +90,16 @@
 .ep-category .cattitre1{font-size:23px}
 .cat-agora .ep-forum-card{min-height:115px}
 }
+/* DERNIER MESSAGE : AFFICHAGE UNIQUE */
+.ep-forum-card .agora-mini-info{display:none!important}
+.ep-forum-card .forum_lastpost{display:flex!important}
+.cat-agora .ep-forum-card .forum_lastpost{display:none!important}
+.cat-agora .ep-forum-card .agora-mini-info{display:flex!important}
+
+/* AVATAR DU DERNIER MESSAGE */
+.ep-forum-card .forum_lastpost .lastpost-avatar img{width:36px!important;height:36px!important;max-width:36px!important;max-height:36px!important;object-fit:cover;border-radius:50%}
+.ep-forum-card .forum_lastpost .lastpost-avatar{width:36px!important;height:36px!important;flex:0 0 36px!important;overflow:hidden;border-radius:50%}
+
+/* ÉVITER LES DÉBORDEMENTS */
+.ep-forum-card .forum_lastpost{min-height:58px;height:auto;flex-shrink:0}
+.ep-forum-card .forum_lastpost .lastpost-infos{min-width:0;overflow:hidden}
