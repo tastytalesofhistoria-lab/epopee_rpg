@@ -12,9 +12,9 @@
 .ep-category.is-collapsed .ep-forum-grid{display:none}
 .ep-category.is-collapsed>.header{border-bottom:0}
 
-/* TITRES DES FORUMS : ÉCLAT DIVIN */
-.ep-forum-card .forumtitle{position:relative;display:inline-block;color:#234455!important;text-decoration:none!important;text-transform:uppercase;background:linear-gradient(110deg,#234455 0%,#3489bd 45%,#234455 75%);background-size:200% auto;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;transition:background-position .6s ease,filter .4s ease,letter-spacing .4s ease}
-.ep-forum-card .forumtitle:hover{background-position:100% center;filter:drop-shadow(0 0 5px rgba(223,183,125,.8));letter-spacing:1px}
+/* TITRES DES FORUMS : EFFET ÉPIQUE DORÉ */
+.ep-forum-card .forumtitle{position:relative;display:inline-block;color:#a76635!important;text-decoration:none!important;text-transform:uppercase;background:linear-gradient(110deg,#a76635 0%,#dfb77d 25%,#fff0c9 45%,#dfb77d 60%,#a76635 85%);background-size:250% auto;background-position:0 center;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;transition:background-position .7s ease,filter .4s ease,letter-spacing .4s ease}
+.ep-forum-card .forumtitle:hover{background-position:100% center;filter:drop-shadow(0 0 3px rgba(223,183,125,.65)) drop-shadow(0 0 7px rgba(167,102,53,.4));letter-spacing:1px}
 
 /* GRILLE DES FORUMS */
 .ep-forum-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px!important;margin:0!important;box-sizing:border-box}
@@ -54,15 +54,22 @@
 .cat-staff .staff-lastpost-hover{position:relative;display:flex;align-items:stretch;justify-content:stretch;flex:1 1 auto;width:100%;min-width:0;min-height:74px;overflow:hidden}
 .cat-staff .staff-avatar{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;width:100%;height:100%;overflow:hidden;border:1px solid #a76635;border-radius:0;background:#263b46;cursor:pointer;transition:opacity .2s ease;box-sizing:border-box}
 .cat-staff .staff-avatar img{display:block;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover;border-radius:0}
-.cat-staff .staff-lastpost-infos{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;width:100%;height:100%;padding:10px 12px;background:#d3d0c4;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease;box-sizing:border-box;overflow:hidden}
-.cat-staff .staff-lastpost-hover:hover .staff-lastpost-infos{opacity:1;visibility:visible}
-.cat-staff .staff-lastpost-hover:hover .staff-avatar{opacity:0}
-.cat-staff .staff-lastpost-infos .lastpost_link{display:block;width:100%;max-width:100%;color:#234455;font-family:'Cinzel',serif;font-size:11px;font-weight:bold;line-height:1.4;white-space:normal;overflow-wrap:anywhere}
+.cat-staff .staff-lastpost-infos{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;width:100%;height:100%;padding:10px 12px;background:#d3d0c4;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease;box-sizing:border-box;overflow:hidden;pointer-events:none}
+.cat-staff .staff-lastpost-hover:hover .staff-lastpost-infos{opacity:1;visibility:visible;pointer-events:auto}
+.cat-staff .staff-lastpost-hover:hover .staff-avatar{opacity:0;pointer-events:none}
+.cat-staff .staff-lastpost-infos .lastpost_link{display:block;width:100%;max-width:100%;color:#234455;font-family:'Cinzel',serif;font-size:11px;font-weight:bold;line-height:1.4;white-space:normal;overflow-wrap:anywhere;text-decoration:none}
+.cat-staff .staff-lastpost-infos .lastpost_link:hover{color:#a76635}
 .cat-staff .staff-lastpost-infos .lastpost_auteurdate{display:block;width:100%;color:#a76635;font-size:10px;line-height:1.3;white-space:normal}
 .cat-staff .staff-lastpost-infos .lastpost_auteurdate a{color:#a76635;font-weight:bold;text-decoration:none}
 .cat-staff .staff-lastpost-hover>.lastpost-avatar,.cat-staff .staff-lastpost-hover>.lastpost-infos{display:none!important}
 .cat-staff .forum_lastpost>.lastpost-avatar,.cat-staff .forum_lastpost>.lastpost-infos{display:none!important}
 .cat-staff .forum_lastpost .AD_LastPA{display:none}
+
+/* DERNIER POST : ADMINISTRATION ET AUTRES CATÉGORIES */
+.cat-administration .staff-lastpost-hover,.cat-gestion .staff-lastpost-hover,.cat-ecriture .staff-lastpost-hover{position:relative;z-index:4;pointer-events:auto}
+.cat-administration .staff-lastpost-infos,.cat-gestion .staff-lastpost-infos,.cat-ecriture .staff-lastpost-infos{position:relative;inset:auto;z-index:5;display:flex;opacity:1;visibility:visible;pointer-events:auto}
+.cat-administration .staff-avatar,.cat-gestion .staff-avatar,.cat-ecriture .staff-avatar{display:none!important}
+.cat-administration .staff-lastpost-infos a,.cat-gestion .staff-lastpost-infos a,.cat-ecriture .staff-lastpost-infos a{position:relative;z-index:6;display:inline-block;pointer-events:auto;cursor:pointer}
 
 /* AGORA */
 .ep-forum-card .agora-mini-info{display:none!important}
@@ -114,11 +121,5 @@
 .ep-forum-card,.cat-administration .ep-forum-card,.cat-administration .forum-correspondances,.cat-administration .forum-invites,.cat-administration .forum-annonces,.cat-gestion .forum-intendance,.cat-gestion .forum-peregrinations,.cat-agora .ep-forum-card{grid-column:1/-1}
 .ep-category>.header{min-height:60px;padding:12px 15px}
 .ep-category .cattitre1{font-size:23px}
-
-   /* CORRECTION DU CLIC SUR LE DERNIER POST : ADMINISTRATION */
-.cat-administration .ep-forum-card .staff-lastpost-hover{position:relative;z-index:5;pointer-events:auto}
-.cat-administration .ep-forum-card .staff-lastpost-infos{position:relative;inset:auto;z-index:6;opacity:1;visibility:visible;pointer-events:auto}
-.cat-administration .ep-forum-card .staff-lastpost-infos a,.cat-administration .ep-forum-card .staff-lastpost-infos .lastpost_auteurdate a{position:relative;z-index:7;display:inline-block;pointer-events:auto;cursor:pointer}
-.cat-administration .ep-forum-card .staff-avatar{pointer-events:none}
 .cat-agora .ep-forum-card{min-height:115px}
 }
