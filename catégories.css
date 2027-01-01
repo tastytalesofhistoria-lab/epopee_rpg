@@ -1,4 +1,3 @@
-
 /* ========================================
    EPOPEE - INDEX GENERAL
 ======================================== */
@@ -30,8 +29,6 @@
 .ep-forum-card .forum-content{display:flex;flex-direction:column;width:100%;min-width:0;box-sizing:border-box}
 .ep-forum-card .hierarchy{display:flex;align-items:center;justify-content:flex-start;gap:8px;min-height:43px;padding:9px 14px;border-bottom:1px solid #d5c9b5;box-sizing:border-box}
 .ep-forum-card .forum-title-wrap{min-width:0;margin:0!important;font-family:'Cinzel',serif;font-size:16px;font-weight:bold;line-height:1.3}
-
-/* MASQUER LES COMPTEURS EN HAUT */
 .ep-forum-card .sujetmess{display:none!important}
 
 /* DESCRIPTIONS */
@@ -55,6 +52,16 @@
 .ep-forum-card .staff-stats span{display:flex;align-items:center;gap:5px;white-space:nowrap}
 .ep-forum-card .staff-stats b{display:inline-block;color:#a76635;font-family:'Cinzel',serif;font-size:11px;font-weight:700}
 .ep-forum-card .staff-stats strong{display:inline-block;color:#234455;font-family:'Cinzel',serif;font-size:12px;font-weight:700}
+
+/* CASE DE L'ICONE NEW / OLD / LOCK */
+.ep-forum-card .forum-status{position:relative;display:flex;align-items:center;justify-content:center;flex:0 0 64px;width:64px;height:64px;margin-left:auto;overflow:hidden;border:1px solid #a76635;border-radius:3px;background:#e4dfd2;box-shadow:0 2px 5px rgba(20,43,55,.12);box-sizing:border-box}
+.ep-forum-card .forum-status-icon{position:relative;z-index:1;display:block;width:auto!important;height:auto!important;max-width:100%;max-height:100%;object-fit:contain}
+.ep-forum-card .forum-status-avatar{position:absolute;inset:0;z-index:2;display:none;align-items:center;justify-content:center;overflow:hidden;background:#263b46}
+.ep-forum-card .forum-status-avatar img{display:block;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover}
+.ep-forum-card.has-new-posts .forum-status-avatar{display:flex}
+.ep-forum-card.has-new-posts .forum-status-icon{opacity:.15}
+
+/* LIENS ET DERNIER POST */
 .ep-forum-card .lastpost-avatar{display:flex;align-items:center;justify-content:center;flex:0 0 36px;width:36px;height:36px;overflow:hidden;border:1px solid #c9b99b;border-radius:50%;background:#263b46}
 .ep-forum-card .lastpost-avatar img{display:block;width:36px!important;height:36px!important;max-width:36px!important;max-height:36px!important;object-fit:cover;border-radius:50%}
 .ep-forum-card .lastpost_link{display:block;max-width:100%;overflow:hidden;color:#234455;font-family:'Cinzel',serif;font-size:11px;font-weight:bold;text-overflow:ellipsis;white-space:nowrap;text-decoration:none}
@@ -142,4 +149,5 @@
 	.ep-category>.header{min-height:60px;padding:12px 15px}
 	.ep-category .cattitre1{font-size:23px}
 	.cat-agora .ep-forum-card{min-height:115px}
+	.ep-forum-card .forum-status{flex-basis:52px;width:52px;height:52px}
 }
