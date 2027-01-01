@@ -12,60 +12,68 @@
 .ep-category.is-collapsed .ep-forum-grid{display:none}
 .ep-category.is-collapsed>.header{border-bottom:0}
 
-
-
-/* EPOPEE - GOLD FOIL ANIME */
-.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle{
-display:inline-block!important;
-position:relative!important;
-color:#142b37!important;
--webkit-text-fill-color:#142b37!important;
-text-decoration:none!important;
-text-decoration-line:none!important;
-border:0!important;
-border-bottom:0!important;
-outline:0!important;
-box-shadow:none!important;
-background:none!important;
-background-image:none!important;
-text-shadow:none!important;
-text-transform:uppercase;
-letter-spacing:.04em;
-font-family:'Cinzel',serif;
-font-weight:700;
+/* EPOPEE - TITRES DES FORUMS */
+.ep-category .ep-forum-card .forum-title-wrap{
+    margin:0!important;
+    padding:0!important;
+    border:0!important;
+    background:none!important;
+    box-shadow:none!important;
+    font-family:'Cinzel',serif;
+    font-size:16px;
+    font-weight:700;
+    line-height:1.3;
+}
+.ep-category .ep-forum-card .forum-title-wrap>a.forumtitle,
+.ep-category .ep-forum-card .forum-title-wrap>a.forumtitle:link,
+.ep-category .ep-forum-card .forum-title-wrap>a.forumtitle:visited{
+    display:inline-block!important;
+    position:relative!important;
+    color:#142b37!important;
+    -webkit-text-fill-color:#142b37!important;
+    text-decoration:none!important;
+    text-decoration-line:none!important;
+    border:0!important;
+    border-bottom:0!important;
+    outline:0!important;
+    box-shadow:none!important;
+    background:none!important;
+    background-image:none!important;
+    text-shadow:none!important;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    transition:color .25s ease;
 }
 
-/* EFFET OR AU SURVOL */
-.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:hover{
-color:transparent!important;
--webkit-text-fill-color:transparent!important;
-background-image:linear-gradient(108deg,#70430b 0%,#bd8426 15%,#e9bd59 25%,#f8df91 32%,#ad7019 43%,#e9c363 55%,#8e560b 68%,#d9aa48 80%,#f1d17b 90%,#9b6818 100%)!important;
-background-size:230% 100%!important;
-background-position:115% 0!important;
-background-repeat:no-repeat!important;
--webkit-background-clip:text!important;
-background-clip:text!important;
-text-decoration:none!important;
-border:0!important;
-border-bottom:0!important;
-box-shadow:none!important;
-text-shadow:0 1px 0 rgba(255,230,160,.25),0 5px 12px rgba(20,43,55,.2)!important;
-animation:ep-gold-foil 3.1s ease-in-out infinite!important;
+/* OR METALLISE ANIME AU SURVOL */
+.ep-category .ep-forum-card .forum-title-wrap>a.forumtitle:hover{
+    color:transparent!important;
+    -webkit-text-fill-color:transparent!important;
+    background:linear-gradient(108deg,#80500c 0%,#bd8426 15%,#e9bd59 25%,#f2d47d 32%,#ad7019 43%,#e9c363 55%,#8e560b 68%,#d9aa48 80%,#f1d17b 90%,#9b6818 100%)!important;
+    background-size:230% 100%!important;
+    background-position:115% 0!important;
+    background-repeat:no-repeat!important;
+    -webkit-background-clip:text!important;
+    background-clip:text!important;
+    text-decoration:none!important;
+    border:0!important;
+    box-shadow:none!important;
+    text-shadow:0 1px 1px rgba(20,43,55,.2)!important;
+    animation:ep-gold-foil 3.1s ease-in-out infinite!important;
 }
 
 @keyframes ep-gold-foil{
-0%{background-position:115% 0;filter:saturate(1)}
-45%{background-position:0% 0;filter:saturate(1.4) brightness(1.15)}
-100%{background-position:-35% 0;filter:saturate(1)}
+    0%{background-position:115% 0}
+    45%{background-position:0 0}
+    100%{background-position:-35% 0}
 }
 
 @media(prefers-reduced-motion:reduce){
-.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:hover{
-animation:none!important;
-background-position:45% 0!important;
+    .ep-category .ep-forum-card .forum-title-wrap>a.forumtitle:hover{
+        animation:none!important;
+        background-position:45% 0!important;
+    }
 }
-}
-
 
 
 /* GRILLE DES FORUMS */
