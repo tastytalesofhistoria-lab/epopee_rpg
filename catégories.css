@@ -14,8 +14,11 @@
 .cat-ecriture{order:5}
 
 /* TITRES DES CATEGORIES */
-.ep-category>.header{position:relative;display:flex!important;align-items:center!important;justify-content:center!important;min-height:110px;margin:0!important;padding:20px 25px!important;background:#263b46!important;border:0!important;border-bottom:2px solid #b58a52!important;box-shadow:none!important;text-align:center!important;box-sizing:border-box}
-.ep-category>.header .cattitre1{display:block!important;width:100%;margin:0!important;padding:0!important;background:transparent!important;border:0!important;color:#e4dfd2!important;-webkit-text-fill-color:#e4dfd2!important;font-family:'Cinzel Decorative',serif!important;font-size:34px!important;font-weight:600!important;line-height:1.25!important;letter-spacing:1px!important;text-align:center!important;text-transform:uppercase!important;text-shadow:none!important}
+.ep-category>.header{position:relative;display:flex!important;align-items:center!important;
+					 justify-content:center!important;min-height:110px;margin:0!important;padding:20px 25px!important;
+					 background:#263b46!important;border:0!important;border-bottom:2px solid #b58a52!important;box-shadow:none!important;text-align:center!important;box-sizing:border-box}
+.ep-category>.header .cattitre1{display:block!important;width:100%;margin:0!important;padding:0!important;background:transparent!important;border:0!important;
+								color:#e4dfd2!important;-webkit-text-fill-color:#e4dfd2!important;font-family:'Cinzel Decorative',serif!important;font-size:25px!important;font-weight:600!important;line-height:1.25!important;letter-spacing:1px!important;text-align:center!important;text-transform:uppercase!important;text-shadow:none!important}
 .ep-category>.header:before,.ep-category>.header:after,.ep-category>.header .cattitre1:before,.ep-category>.header .cattitre1:after{display:none!important;content:none!important}
 
 /* ANCIENS BOUTONS DE REPLI */
