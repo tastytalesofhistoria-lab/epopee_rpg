@@ -7,12 +7,13 @@
 
 /* BASE DES CATEGORIES */
 .ep-category{position:relative;margin:0!important;padding:0!important;background:#b58a50!important;border:2px solid #263b46!important;border-radius:4px;overflow:hidden;box-shadow:0 5px 18px rgba(20,43,55,.18)}
-.ep-category>.header{position:relative;display:flex;align-items:center;justify-content:space-between;min-height:65px;padding:15px 25px!important;background:#b58a50!important;border-bottom:2px solid #263b46}
-.ep-category .cattitre1{color:#f4ebdd!important;font-family:'Cinzel',serif!important;font-size:21px!important;font-weight:600;letter-spacing:2px;text-transform:uppercase}
 
-/* REPLI DES CATEGORIES */
-.btn-collapse{display:flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;color:#f4ebdd!important;background:#263b46!important;border:1px solid #f4ebdd!important;border-radius:3px;cursor:pointer;transition:.25s}
-.btn-collapse:hover{color:#263b46!important;background:#f4ebdd!important}
+/* TITRES DES CATEGORIES */
+.ep-category>.header{position:relative;display:flex;align-items:center;justify-content:center;min-height:65px;padding:18px 25px!important;background:#263b46!important;border:0!important;box-shadow:none!important}
+.ep-category .cattitre1{display:block;width:100%;margin:0!important;padding:0!important;color:#dfb77d!important;font-family:'Cinzel',serif!important;font-size:21px!important;font-weight:600!important;letter-spacing:2px;text-align:center!important;text-transform:uppercase}
+
+/* SUPPRESSION DU REPLI */
+.ep-category .btn-collapse{display:none!important}
 .ep-category.is-collapsed .ep-forum-grid{display:none!important}
 
 /* GRILLE DES FORUMS */
@@ -20,7 +21,7 @@
 .ep-forum-card{position:relative;display:block!important;min-width:0;margin:0!important;padding:0!important;background:#b58a50!important;border:2px solid #263b46!important;border-radius:3px;overflow:hidden;list-style:none!important}
 .ep-forum-card .forum-content{display:flex;flex-direction:column;height:100%;min-height:190px}
 
-/* TITRES */
+/* TITRES DES FORUMS */
 .ep-forum-card .hierarchy{padding:16px 18px 10px;margin:0;background:rgba(38,59,70,.12);border-bottom:1px solid rgba(38,59,70,.55)}
 .ep-forum-card .forum-title-wrap{margin:0!important;padding:0!important;font-family:'Cinzel',serif!important;font-size:16px!important;font-weight:600;line-height:1.4}
 .ep-forum-card .forumtitle{position:relative;display:inline-block;color:#f4ebdd!important;text-decoration:none!important;letter-spacing:.8px;transition:color .25s ease}
