@@ -28,7 +28,39 @@ background:none!important;
 background-image:none!important;
 text-shadow:none!important;
 }
+/* EPOPEE - SUPPRESSION DEFINITIVE DU SOULIGNEMENT DES TITRES */
+.ep-category .ep-forum-card .forum-title-wrap,
+.ep-category .ep-forum-card .forum-title-wrap::before,
+.ep-category .ep-forum-card .forum-title-wrap::after{
+	border:0!important;
+	border-bottom:0!important;
+	background-image:none!important;
+	box-shadow:none!important;
+	text-decoration:none!important;
+}
 
+.ep-category .ep-forum-card .forum-title-wrap .forumtitle,
+.ep-category .ep-forum-card .forum-title-wrap .forumtitle:link,
+.ep-category .ep-forum-card .forum-title-wrap .forumtitle:visited,
+.ep-category .ep-forum-card .forum-title-wrap .forumtitle:hover,
+.ep-category .ep-forum-card .forum-title-wrap .forumtitle:active{
+	border:0!important;
+	border-bottom:0!important;
+	outline:0!important;
+	box-shadow:none!important;
+	text-decoration:none!important;
+	text-decoration-line:none!important;
+	background-image:none;
+}
+
+.ep-category .ep-forum-card .forum-title-wrap .forumtitle::before,
+.ep-category .ep-forum-card .forum-title-wrap .forumtitle::after{
+	content:none!important;
+	display:none!important;
+	border:0!important;
+	box-shadow:none!important;
+	text-decoration:none!important;
+}
 /* SUPPRESSION DU SOULIGNEMENT */
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle::before,
 .ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle::after{
