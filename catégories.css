@@ -12,15 +12,56 @@
 .ep-category.is-collapsed .ep-forum-grid{display:none}
 .ep-category.is-collapsed>.header{border-bottom:0}
 
-/* TITRES DES FORUMS : BLEU NUIT > OR METALLISE */
-.ep-forum-card .forum-title-wrap{margin:0!important;font-family:'Cinzel',serif;font-size:16px;font-weight:700;line-height:1.3}
-.ep-forum-card .forumtitle{position:relative;display:inline-block;color:#142b37!important;text-decoration:none!important;border:0!important;border-bottom:0!important;background:none!important;box-shadow:none!important;text-transform:uppercase;letter-spacing:.04em;text-shadow:none;transition:color .25s ease}
-.ep-forum-card .forumtitle:link,.ep-forum-card .forumtitle:visited,.ep-forum-card .forumtitle:hover,.ep-forum-card .forumtitle:active{text-decoration:none!important;border-bottom:0!important}
-.ep-forum-card .forumtitle:hover{color:transparent!important;background:linear-gradient(108deg,#7a4a08 0%,#f2c15d 18%,#fff4b8 24%,#b87014 36%,#f6d66d 51%,#8e560b 68%,#fff0a2 76%,#c98218 100%) 115% 0/230% 100%;-webkit-background-clip:text;background-clip:text;text-shadow:0 1px 0 rgba(255,244,184,.45),0 4px 12px rgba(20,43,55,.3);animation:ep-gold-foil 3.1s ease-in-out infinite}
-@keyframes ep-gold-foil{0%,100%{background-position:115% 0;filter:saturate(1.05)}45%{background-position:-35% 0;filter:saturate(1.35) brightness(1.12)}}
-@media(prefers-reduced-motion:reduce){.ep-forum-card .forumtitle:hover{animation:none;background-position:50% 0}}
+/* EPOPEE - TITRES BLEU NUIT ET OR METALLISE */
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle,
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:link,
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:visited{
+display:inline-block!important;
+position:relative!important;
+color:#142b37!important;
+-webkit-text-fill-color:#142b37!important;
+text-decoration:none!important;
+border:0!important;
+border-bottom:0!important;
+box-shadow:none!important;
+background:none!important;
+background-image:none!important;
+text-shadow:none!important;
+}
 
+/* SUPPRESSION DU SOULIGNEMENT */
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle::before,
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle::after{
+text-decoration:none!important;
+border:0!important;
+box-shadow:none!important;
+}
 
+/* OR METALLISE AU SURVOL */
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:hover{
+color:transparent!important;
+-webkit-text-fill-color:transparent!important;
+background-image:linear-gradient(110deg,#80500c 0%,#c18a2e 12%,#f8df91 23%,#fff5ce 29%,#b77a19 40%,#f5d477 52%,#98600e 65%,#eac15e 78%,#fff0b0 88%,#a66c16 100%)!important;
+background-size:250% 100%!important;
+background-position:100% 0!important;
+-webkit-background-clip:text!important;
+background-clip:text!important;
+text-decoration:none!important;
+border:0!important;
+border-bottom:0!important;
+box-shadow:none!important;
+text-shadow:0 1px 1px rgba(20,43,55,.2)!important;
+animation:ep-gold-foil 3s ease-in-out infinite!important;
+}
+
+@keyframes ep-gold-foil{
+0%,100%{background-position:100% 0}
+50%{background-position:0 0}
+}
+
+@media(prefers-reduced-motion:reduce){
+.ep-category .ep-forum-card .hierarchy .forum-title-wrap>a.forumtitle:hover{animation:none!important;background-position:50% 0!important}
+}
 /* GRILLE DES FORUMS */
 .ep-forum-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px!important;margin:0!important;box-sizing:border-box}
 .ep-forum-card{display:flex!important;min-width:0;margin:0!important;padding:0!important;list-style:none!important;background:#f7f5ef;border:1px solid #c9b99b;border-top:3px solid #dfb77d;border-radius:7px;overflow:hidden;box-shadow:0 3px 7px rgba(20,43,55,.10);box-sizing:border-box}
