@@ -3,20 +3,20 @@
    EPOPEE — CATEGORIES MODERNBB
    Bleu profond, or vieilli et ivoire
 ===================================================== */
-
 .categories-wrapper{display:flex;flex-direction:column;gap:25px}
 
 /* BASE DES CATEGORIES */
 .ep-category{position:relative;margin:0!important;padding:0!important;background:#263b46!important;border:2px solid #b58a50!important;border-radius:4px;overflow:hidden;box-shadow:0 5px 18px rgba(20,43,55,.18)}
 
 /* TITRES DES CATEGORIES */
-.ep-category>.header{position:relative;display:flex;align-items:center;justify-content:center;min-height:65px;padding:18px 25px!important;background:#e4dfd2!important;border:0!important;box-shadow:none!important}
-.ep-category .cattitre1{display:block;width:100%;margin:0!important;padding:0!important;color:#263b46!important;font-family:'Cinzel',serif!important;font-size:21px!important;font-weight:600!important;letter-spacing:2px;text-align:center!important;text-transform:uppercase}
-/* SUPPRESSION DU REPLI */
+.ep-category>.header{position:relative;display:flex;align-items:center;justify-content:center;min-height:65px;padding:18px 25px!important;background:#263b46!important;border:0!important;box-shadow:none!important}
+.ep-category .cattitre1{display:block;width:100%;margin:0!important;padding:0!important;color:#f4ebdd!important;font-family:'Cinzel',serif!important;font-size:21px!important;font-weight:600!important;letter-spacing:2px;text-align:center!important;text-transform:uppercase}
+
+/* REPLI */
 .ep-category .btn-collapse{display:none!important}
 .ep-category.is-collapsed .ep-forum-grid{display:none!important}
 
-/* GRILLE DES FORUMS */
+/* GRILLE */
 .ep-forum-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:12px;margin:0!important;padding:15px!important;background:#b58a50!important}
 .ep-forum-card{position:relative;display:block!important;min-width:0;margin:0!important;padding:0!important;background:#263b46!important;border:1px solid #b58a50!important;border-radius:3px;overflow:hidden;list-style:none!important}
 .ep-forum-card .forum-content{display:flex;flex-direction:column;height:100%;min-height:190px;background:#263b46}
@@ -25,21 +25,21 @@
 .ep-forum-card .hierarchy{flex:0 0 auto;padding:16px 18px 10px;margin:0;background:#263b46;border-bottom:1px solid rgba(223,183,125,.45)}
 .ep-forum-card .forum-title-wrap{margin:0!important;padding:0!important;font-family:'Cinzel',serif!important;font-size:16px!important;font-weight:600;line-height:1.4}
 .ep-forum-card .forumtitle{position:relative;display:inline-block;color:#dfb77d!important;text-decoration:none!important;letter-spacing:.8px;transition:color .25s ease}
-.ep-forum-card .forumtitle:hover{color:#fff!important}
+.ep-forum-card .forumtitle:hover{color:#f4ebdd!important}
 
 /* DESCRIPTION */
 .ep-forum-card .descrpfo{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;padding:0 18px 15px;color:#f4ebdd;font-family:'Inter',sans-serif;font-size:12px;line-height:1.6;background:#263b46}
 .ep-forum-card .forum-description{color:#f4ebdd}
-.ep-forum-card .forum-description a,.ep-forum-card .forum-moderators a,.ep-forum-card .forum-links a{color:#dfb77d!important;text-decoration:none!important;font-weight:600}
-.ep-forum-card .forum-description a:hover,.ep-forum-card .forum-moderators a:hover,.ep-forum-card .forum-links a:hover{color:#fff!important}
+.ep-forum-card .forum-description a,.ep-forum-card .forum-moderators a,.ep-forum-card .forum-links a{color:#f4ebdd!important;text-decoration:underline!important;font-weight:600;transition:color .2s ease}
+.ep-forum-card .forum-description a:hover,.ep-forum-card .forum-moderators a:hover,.ep-forum-card .forum-links a:hover{color:#b58a50!important}
 .ep-forum-card .forum-moderators{margin-top:8px;color:#d3d0c4;font-size:10px}
 .ep-forum-card .forum-links{margin-top:7px}
 
 /* SOUS-FORUMS */
-.ep-forum-card .subforums-list{display:block;margin-top:auto!important;padding:8px 0 0!important;border:0!important;color:#dfb77d;font-size:10px;line-height:1.8}
+.ep-forum-card .subforums-list{display:block;margin-top:auto!important;padding:8px 0 0!important;border:0!important;color:#f4ebdd;font-size:10px;line-height:1.8}
 .ep-forum-card .subforums-list strong{display:none}
-.ep-forum-card .subforums-list a{display:inline-block;color:#dfb77d!important;text-decoration:none!important}
-.ep-forum-card .subforums-list a:hover{color:#fff!important}
+.ep-forum-card .subforums-list a{display:inline-block;color:#f4ebdd!important;text-decoration:none!important;transition:color .2s ease}
+.ep-forum-card .subforums-list a:hover{color:#b58a50!important}
 
 /* DERNIER MESSAGE */
 .ep-lastpost{position:relative;display:flex;align-items:center;flex:0 0 auto;gap:10px;min-height:75px;margin-top:auto!important;padding:10px 12px;background:#142b37;border-top:1px solid #b58a50}
@@ -50,13 +50,13 @@
 .ep-stats b{color:#dfb77d}
 .ep-stats strong{color:#f4ebdd;font-weight:600}
 
-/* AVATAR + INFORMATIONS */
+/* AVATAR ET INFORMATIONS */
 .ep-lastpost-hover{display:flex;align-items:center;flex:1;min-width:0;gap:10px}
 .ep-lastpost-avatar{flex:0 0 42px;width:42px;height:42px;overflow:hidden;border:1px solid #b58a50;border-radius:3px}
 .ep-lastpost-avatar img{display:block;width:100%;height:100%;object-fit:cover}
 .ep-lastpost-infos{display:flex;flex-direction:column;flex:1;min-width:0;gap:4px;overflow:hidden}
 .ep-lastpost-link{display:block;color:#dfb77d!important;font-family:'Cinzel',serif;font-size:10px;font-weight:600;line-height:1.4;text-decoration:none!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ep-lastpost-link:hover{color:#fff!important}
+.ep-lastpost-link:hover{color:#f4ebdd!important}
 .ep-lastpost-author{color:#e4dfd2;font-size:9px;line-height:1.4}
 
 /* ICONE D'ETAT */
@@ -91,23 +91,19 @@
 .forum-annonces .forumtitle:hover{color:#263b46!important}
 .forum-annonces .descrpfo{background:#b58a50!important;color:#f4ebdd!important}
 .forum-annonces .forum-description{color:#f4ebdd!important}
-.forum-annonces .forum-description a{color:#263b46!important}
-.forum-annonces .subforums-list a{color:#263b46!important}
-.forum-annonces .ep-lastpost{background:#263b46;border-top:2px solid #263b46}
+.forum-annonces .forum-description a,.forum-annonces .forum-moderators a,.forum-annonces .forum-links a{color:#f4ebdd!important}
+.forum-annonces .forum-description a:hover,.forum-annonces .forum-moderators a:hover,.forum-annonces .forum-links a:hover{color:#263b46!important}
+.forum-annonces .subforums-list a{color:#f4ebdd!important}
+.forum-annonces .subforums-list a:hover{color:#263b46!important}
+.forum-annonces .ep-lastpost{background:#142b37;border-top:1px solid #263b46}
 .forum-annonces .ep-stats b{color:#dfb77d}
 
 /* AUTRES FORUMS */
-.forum-correspondances{border-color:#b58a50!important}
-.forum-invites{border-color:#b58a50!important}
-.forum-intendance{border-color:#b58a50!important}
-.forum-peregrinations{border-color:#b58a50!important}
+.forum-correspondances,.forum-invites,.forum-intendance,.forum-peregrinations{border-color:#b58a50!important}
 
-/* CATEGORIES */
-.cat-staff .ep-forum-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.cat-administration .ep-forum-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.cat-gestion .ep-forum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.cat-agora .ep-forum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.cat-ecriture .ep-forum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* DISPOSITION DES CATEGORIES */
+.cat-staff .ep-forum-grid,.cat-administration .ep-forum-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cat-gestion .ep-forum-grid,.cat-agora .ep-forum-grid,.cat-ecriture .ep-forum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 
 /* ADMINISTRATION */
 .cat-administration .forum-correspondances{grid-column:span 2}
@@ -129,7 +125,7 @@
 /* LIENS HAUT ET BAS */
 .linklist.top,.linklist.bottom{display:flex;flex-wrap:wrap;gap:8px;padding:10px 0}
 .linklist.top a,.linklist.bottom a{color:#263b46!important;text-decoration:none!important}
-.linklist.top a:hover,.linklist.bottom a:hover{color:#dfb77d!important}
+.linklist.top a:hover,.linklist.bottom a:hover{color:#b58a50!important}
 
 /* RESPONSIVE */
 @media(max-width:900px){
