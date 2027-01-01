@@ -1,3 +1,4 @@
+
 /* =====================================================
    EPOPEE — CATEGORIES MODERNBB
    Bleu profond, or vieilli et ivoire
@@ -27,7 +28,7 @@
 .ep-forum-card .forumtitle:hover{color:#f4ebdd!important}
 
 /* DESCRIPTION */
-.ep-forum-card .descrpfo{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;padding:12px 18px 15px;color:#f4ebdd;font-family:'Inter',sans-serif;font-size:12px;line-height:1.6;background:#263b46;box-sizing:border-box}
+.ep-forum-card .descrpfo{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;padding:12px 18px 0;color:#f4ebdd;font-family:'Inter',sans-serif;font-size:12px;line-height:1.6;background:#263b46;box-sizing:border-box}
 .ep-forum-card .annonces-text{display:flex;flex-direction:column;flex:1 1 auto;min-width:0;min-height:0}
 .ep-forum-card .forum-description{color:#f4ebdd}
 .ep-forum-card .forum-description a,.ep-forum-card .forum-moderators a,.ep-forum-card .forum-links a{color:#f4ebdd!important;text-decoration:none!important;font-weight:600;transition:color .2s ease}
@@ -37,7 +38,7 @@
 
 /* IMAGE DES MOIRES : ANNONCES UNIQUEMENT */
 .annonces-image{display:none!important}
-.forum-annonces .descrpfo{display:flex;flex-direction:row;align-items:flex-start;gap:20px;padding:15px 18px;background:#b58a50!important;color:#f4ebdd}
+.forum-annonces .descrpfo{display:flex;flex-direction:row;align-items:stretch;gap:20px;padding:15px 18px 0;background:#b58a50!important;color:#f4ebdd}
 .forum-annonces .annonces-image{display:block!important;flex:0 0 180px;width:180px;height:130px;overflow:hidden;border:1px solid rgba(38,59,70,.65);box-sizing:border-box}
 .forum-annonces .annonces-image img{display:block;width:100%;height:100%;object-fit:cover}
 .forum-annonces .annonces-text{display:flex;flex:1 1 auto;min-width:0;min-height:130px;flex-direction:column}
@@ -45,15 +46,16 @@
 .forum-annonces .forum-description a,.forum-annonces .forum-moderators a,.forum-annonces .forum-links a{color:#f4ebdd!important}
 .forum-annonces .forum-description a:hover,.forum-annonces .forum-moderators a:hover,.forum-annonces .forum-links a:hover{color:#263b46!important}
 
-/* SOUS-FORUMS : TOUJOURS EN BAS DE LA DESCRIPTION */
-.ep-forum-card .subforums-list{display:block;margin-top:auto!important;padding:12px 0 0!important;border:0!important;color:#f4ebdd;font-size:0!important;line-height:1.8}
+/* SOUS-FORUMS : BANDEAU OR EN BAS DE DESCRIPTION */
+.ep-forum-card .subforums-list{display:block;flex:0 0 auto;width:calc(100% + 36px);box-sizing:border-box;margin:auto -18px 0!important;padding:9px 18px!important;background:#b58a50;border-top:1px solid rgba(20,43,55,.35);color:#263b46;font-size:0!important;line-height:1.6}
 .ep-forum-card .subforums-list strong{display:none!important}
-.ep-forum-card .subforums-list a{display:inline!important;margin:0!important;padding:0!important;color:#f4ebdd!important;font-family:'Inter',sans-serif;font-size:12px!important;font-weight:600;text-decoration:none!important;transition:color .2s ease}
-.ep-forum-card .subforums-list a:hover{color:#b58a50!important}
-.ep-forum-card .subforums-list a+a:before{content:" ✦ ";display:inline;color:#b58a50;font-size:11px;font-weight:700}
-.forum-annonces .subforums-list a{color:#f4ebdd!important}
-.forum-annonces .subforums-list a:hover{color:#263b46!important}
-.forum-annonces .subforums-list a+a:before{color:#263b46}
+.ep-forum-card .subforums-list a{display:inline!important;margin:0!important;padding:0!important;color:#263b46!important;font-family:'Cinzel',serif!important;font-size:10px!important;font-weight:700!important;text-decoration:none!important;text-transform:uppercase;letter-spacing:.5px;transition:color .2s ease}
+.ep-forum-card .subforums-list a:hover{color:#f4ebdd!important}
+.ep-forum-card .subforums-list a+a:before{content:" ✦ ";display:inline;color:#f4ebdd;font-family:serif;font-size:12px;font-weight:700}
+.forum-annonces .subforums-list{background:#b58a50;border-top:1px solid rgba(38,59,70,.45)}
+.forum-annonces .subforums-list a{color:#263b46!important}
+.forum-annonces .subforums-list a:hover{color:#f4ebdd!important}
+.forum-annonces .subforums-list a+a:before{color:#f4ebdd}
 
 /* DERNIER MESSAGE */
 .ep-lastpost{position:relative;display:flex;align-items:center;flex:0 0 auto;gap:10px;min-height:75px;margin-top:auto!important;padding:10px 12px;background:#142b37;border-top:1px solid #b58a50;box-sizing:border-box}
