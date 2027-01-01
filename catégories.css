@@ -114,5 +114,11 @@
 .ep-forum-card,.cat-administration .ep-forum-card,.cat-administration .forum-correspondances,.cat-administration .forum-invites,.cat-administration .forum-annonces,.cat-gestion .forum-intendance,.cat-gestion .forum-peregrinations,.cat-agora .ep-forum-card{grid-column:1/-1}
 .ep-category>.header{min-height:60px;padding:12px 15px}
 .ep-category .cattitre1{font-size:23px}
+
+   /* CORRECTION DU CLIC SUR LE DERNIER POST : ADMINISTRATION */
+.cat-administration .ep-forum-card .staff-lastpost-hover{position:relative;z-index:5;pointer-events:auto}
+.cat-administration .ep-forum-card .staff-lastpost-infos{position:relative;inset:auto;z-index:6;opacity:1;visibility:visible;pointer-events:auto}
+.cat-administration .ep-forum-card .staff-lastpost-infos a,.cat-administration .ep-forum-card .staff-lastpost-infos .lastpost_auteurdate a{position:relative;z-index:7;display:inline-block;pointer-events:auto;cursor:pointer}
+.cat-administration .ep-forum-card .staff-avatar{pointer-events:none}
 .cat-agora .ep-forum-card{min-height:115px}
 }
