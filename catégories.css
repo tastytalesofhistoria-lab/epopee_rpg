@@ -1,9 +1,7 @@
-
 /* =====================================================
    EPOPEE — CATEGORIES MODERNBB
    Bleu profond, or vieilli et ivoire
 ===================================================== */
-
 .categories-wrapper{display:flex;flex-direction:column;gap:25px}
 
 /* BASE DES CATEGORIES */
@@ -11,43 +9,37 @@
 
 /* TITRES DES CATEGORIES */
 .ep-category>.header{position:relative;display:flex;align-items:center;justify-content:center;min-height:65px;padding:18px 25px!important;background:#263b46!important;border:0!important;box-shadow:none!important}
-.ep-category .cattitre1{display:block;width:100%;margin:0!important;padding:0!important;color:#f4ebdd!important;font-family:'Cinzel',serif!important;font-size:21px!important;font-weight:600!important;letter-spacing:2px;text-align:center!important;text-transform:uppercase}
+.ep-category>.header .cattitre1{display:block;width:100%;margin:0!important;padding:0!important;background:transparent!important;color:#f4ebdd!important;-webkit-text-fill-color:#f4ebdd!important;font-family:'Cinzel',serif!important;font-size:21px!important;font-weight:600!important;letter-spacing:2px;text-align:center!important;text-transform:uppercase;text-shadow:0 1px 2px rgba(0,0,0,.2)}
 
 /* REPLI */
 .ep-category .btn-collapse{display:none!important}
 .ep-category.is-collapsed .ep-forum-grid{display:none!important}
 
 /* GRILLE */
-.ep-forum-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:12px;margin:0!important;padding:15px!important;background:#b58a50!important;list-style:none!important;width:100%;box-sizing:border-box}
+.ep-forum-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:12px;margin:0!important;padding:15px!important;background:#b58a50!important;list-style:none!important}
 .ep-forum-card{position:relative;display:block!important;float:none!important;clear:none!important;width:auto!important;min-width:0;margin:0!important;padding:0!important;background:#263b46!important;border:1px solid #b58a50!important;border-radius:3px;overflow:hidden;list-style:none!important;box-sizing:border-box}
 .ep-forum-card .forum-content{display:flex;flex-direction:column;height:100%;min-height:190px;background:#263b46}
 
 /* TITRES DES FORUMS */
-.ep-forum-card .hierarchy{flex:0 0 auto;margin:0!important;padding:16px 18px 10px!important;background:#263b46!important;border:0!important;box-shadow:none!important}
+.ep-forum-card .hierarchy{flex:0 0 auto;padding:16px 18px 10px;margin:0;background:#263b46;border-bottom:1px solid rgba(223,183,125,.45)}
 .ep-forum-card .forum-title-wrap{margin:0!important;padding:0!important;font-family:'Cinzel',serif!important;font-size:16px!important;font-weight:600;line-height:1.4}
 .ep-forum-card .forumtitle{position:relative;display:inline-block;color:#dfb77d!important;text-decoration:none!important;letter-spacing:.8px;transition:color .25s ease}
 .ep-forum-card .forumtitle:hover{color:#f4ebdd!important}
 
 /* DESCRIPTION */
-.ep-forum-card .descrpfo{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;margin:0!important;padding:0 18px 15px!important;color:#f4ebdd!important;font-family:'Inter',sans-serif;font-size:12px;line-height:1.6;background:#263b46!important}
-.ep-forum-card .forum-description{color:#f4ebdd!important}
-.ep-forum-card .forum-description a{color:#f4ebdd!important;text-decoration:underline!important;font-weight:600;transition:color .2s ease}
-.ep-forum-card .forum-description a:hover{color:#b58a50!important}
+.ep-forum-card .descrpfo{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;padding:0 18px 15px;color:#f4ebdd;font-family:'Inter',sans-serif;font-size:12px;line-height:1.6;background:#263b46}
+.ep-forum-card .forum-description{color:#f4ebdd}
+.ep-forum-card .forum-description a,.ep-forum-card .forum-moderators a,.ep-forum-card .forum-links a{color:#f4ebdd!important;text-decoration:none!important;font-weight:600;transition:color .2s ease}
+.ep-forum-card .forum-description a:hover,.ep-forum-card .forum-moderators a:hover,.ep-forum-card .forum-links a:hover{color:#b58a50!important}
 .ep-forum-card .forum-moderators{margin-top:8px;color:#d3d0c4;font-size:10px}
 .ep-forum-card .forum-links{margin-top:7px}
 
-/* LIENS MODERATEURS ET LIENS DE FORUM */
-.M14_sousfofo{display:block;margin-top:7px;font-size:0!important}
-.M14_sousfofo a{color:#f4ebdd!important;font-size:12px!important;font-weight:600;text-decoration:none!important;transition:color .2s ease}
-.M14_sousfofo a:hover{color:#b58a50!important}
-.M14_sousfofo .forum-moderators{font-size:10px!important}
-.M14_sousfofo .forum-moderators a{font-size:10px!important}
-
-/* SOUS-FORUMS */
-.ep-forum-card .subforums-list{display:block;margin-top:auto!important;padding:8px 0 0!important;border:0!important;color:#f4ebdd;font-size:10px;line-height:1.8}
-.ep-forum-card .subforums-list strong{display:none}
-.ep-forum-card .subforums-list a{display:inline-block;color:#f4ebdd!important;text-decoration:none!important;transition:color .2s ease}
+/* SOUS-FORUMS : ETOILES ENTRE LES LIENS */
+.ep-forum-card .subforums-list{display:block;margin-top:auto!important;padding:8px 0 0!important;border:0!important;color:#f4ebdd;font-size:0!important;line-height:1.8}
+.ep-forum-card .subforums-list strong{display:none!important}
+.ep-forum-card .subforums-list a{display:inline!important;margin:0!important;padding:0!important;color:#f4ebdd!important;font-family:'Inter',sans-serif;font-size:12px!important;font-weight:600;text-decoration:none!important;transition:color .2s ease}
 .ep-forum-card .subforums-list a:hover{color:#b58a50!important}
+.ep-forum-card .subforums-list a+a:before{content:" ✦ ";display:inline;color:#b58a50;font-size:11px;font-weight:700}
 
 /* DERNIER MESSAGE */
 .ep-lastpost{position:relative;display:flex;align-items:center;flex:0 0 auto;gap:10px;min-height:75px;margin-top:auto!important;padding:10px 12px;background:#142b37;border-top:1px solid #b58a50}
@@ -94,12 +86,12 @@
 /* ANNONCES : FOND OR VIEILLI */
 .forum-annonces{background:#b58a50!important;border:1px solid #263b46!important}
 .forum-annonces .forum-content,.forum-annonces .hierarchy,.forum-annonces .descrpfo{background:#b58a50!important}
-.forum-annonces .hierarchy{border:0!important}
-.forum-annonces .forumtitle{color:#f4ebdd!important}
-.forum-annonces .forumtitle:hover{color:#263b46!important}
-.forum-annonces .forum-description{color:#f4ebdd!important}
+.forum-annonces .hierarchy{border-bottom:1px solid rgba(38,59,70,.55)}
+.forum-annonces .forumtitle,.forum-annonces .forum-description,.forum-annonces .descrpfo{color:#f4ebdd!important}
+.forum-annonces .forumtitle:hover,.forum-annonces .forum-description a:hover,.forum-annonces .forum-moderators a:hover,.forum-annonces .forum-links a:hover{color:#263b46!important}
 .forum-annonces .forum-description a,.forum-annonces .forum-moderators a,.forum-annonces .forum-links a,.forum-annonces .subforums-list a{color:#f4ebdd!important}
-.forum-annonces .forum-description a:hover,.forum-annonces .forum-moderators a:hover,.forum-annonces .forum-links a:hover,.forum-annonces .subforums-list a:hover{color:#263b46!important}
+.forum-annonces .subforums-list a:hover{color:#263b46!important}
+.forum-annonces .subforums-list a+a:before{color:#263b46}
 .forum-annonces .ep-lastpost{background:#142b37;border-top:1px solid #263b46}
 .forum-annonces .ep-stats b{color:#dfb77d}
 
@@ -129,16 +121,16 @@
 
 /* LIENS HAUT ET BAS */
 .linklist.top,.linklist.bottom{display:flex;flex-wrap:wrap;gap:8px;padding:10px 0}
-.linklist.top a,.linklist.bottom a{color:#263b46!important;text-decoration:none!important;transition:color .2s ease}
+.linklist.top a,.linklist.bottom a{color:#263b46!important;text-decoration:none!important}
 .linklist.top a:hover,.linklist.bottom a:hover{color:#b58a50!important}
 
 /* RESPONSIVE */
 @media(max-width:900px){
-	.ep-forum-grid,.cat-staff .ep-forum-grid,.cat-administration .ep-forum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ep-forum-grid,.cat-staff .ep-forum-grid,.cat-administration .ep-forum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:600px){
-	.ep-forum-grid,.cat-staff .ep-forum-grid,.cat-administration .ep-forum-grid,.cat-gestion .ep-forum-grid,.cat-agora .ep-forum-grid,.cat-ecriture .ep-forum-grid{grid-template-columns:1fr}
-	.cat-administration .forum-correspondances,.cat-administration .forum-invites,.cat-administration .forum-annonces,.cat-gestion .forum-intendance,.cat-gestion .forum-peregrinations{grid-column:auto}
-	.ep-category>.header{padding:12px 15px!important}
-	.ep-category .cattitre1{font-size:16px!important}
+.ep-forum-grid,.cat-staff .ep-forum-grid,.cat-administration .ep-forum-grid,.cat-gestion .ep-forum-grid,.cat-agora .ep-forum-grid,.cat-ecriture .ep-forum-grid{grid-template-columns:1fr}
+.cat-administration .forum-correspondances,.cat-administration .forum-invites,.cat-administration .forum-annonces,.cat-gestion .forum-intendance,.cat-gestion .forum-peregrinations{grid-column:auto}
+.ep-category>.header{padding:12px 15px!important}
+.ep-category>.header .cattitre1{font-size:16px!important}
 }
