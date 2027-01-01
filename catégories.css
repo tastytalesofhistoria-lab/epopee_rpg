@@ -1,3 +1,4 @@
+
 /* =====================================================
    EPOPEE — CATEGORIES MODERNBB
    Palette : or, ivoire et bleu profond
@@ -17,30 +18,32 @@
 .ep-category.is-collapsed .ep-forum-grid{display:none!important}
 
 /* GRILLE DES FORUMS */
-.ep-forum-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0!important;padding:15px!important;background:#b58a50!important}
+.ep-forum-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:12px;margin:0!important;padding:15px!important;background:#b58a50!important}
 .ep-forum-card{position:relative;display:block!important;min-width:0;margin:0!important;padding:0!important;background:#b58a50!important;border:2px solid #263b46!important;border-radius:3px;overflow:hidden;list-style:none!important}
 .ep-forum-card .forum-content{display:flex;flex-direction:column;height:100%;min-height:190px}
 
 /* TITRES DES FORUMS */
-.ep-forum-card .hierarchy{padding:16px 18px 10px;margin:0;background:rgba(38,59,70,.12);border-bottom:1px solid rgba(38,59,70,.55)}
+.ep-forum-card .hierarchy{flex:0 0 auto;padding:16px 18px 10px;margin:0;background:rgba(38,59,70,.12);border-bottom:1px solid rgba(38,59,70,.55)}
 .ep-forum-card .forum-title-wrap{margin:0!important;padding:0!important;font-family:'Cinzel',serif!important;font-size:16px!important;font-weight:600;line-height:1.4}
 .ep-forum-card .forumtitle{position:relative;display:inline-block;color:#f4ebdd!important;text-decoration:none!important;letter-spacing:.8px;transition:color .25s ease}
 .ep-forum-card .forumtitle:hover{color:#263b46!important}
 
-/* DESCRIPTION */
-.ep-forum-card .descrpfo{flex:1;padding:0 18px 15px;color:#f4ebdd;font-family:'Inter',sans-serif;font-size:12px;line-height:1.6}
+/* DESCRIPTION ET SOUS-FORUMS */
+.ep-forum-card .descrpfo{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;padding:0 18px 15px;color:#f4ebdd;font-family:'Inter',sans-serif;font-size:12px;line-height:1.6}
 .ep-forum-card .forum-description{color:#f4ebdd}
 .ep-forum-card .forum-description a,.ep-forum-card .forum-moderators a,.ep-forum-card .forum-links a{color:#263b46!important;text-decoration:none!important;font-weight:600}
 .ep-forum-card .forum-description a:hover,.ep-forum-card .forum-moderators a:hover,.ep-forum-card .forum-links a:hover{color:#fff!important}
 .ep-forum-card .forum-moderators{margin-top:8px;color:#f0e2ca;font-size:10px}
 .ep-forum-card .forum-links{margin-top:7px}
-.ep-forum-card .subforums-list{margin-top:10px;padding-top:8px;border-top:1px solid rgba(38,59,70,.35);color:#263b46;font-size:10px}
+
+/* SOUS-FORUMS */
+.ep-forum-card .subforums-list{display:block;margin-top:auto!important;padding:8px 0 0!important;border:0!important;border-top:0!important;color:#263b46;font-size:10px;line-height:1.8}
 .ep-forum-card .subforums-list strong{display:none}
-.ep-forum-card .subforums-list a{color:#263b46!important;text-decoration:none!important}
+.ep-forum-card .subforums-list a{display:inline-block;color:#263b46!important;text-decoration:none!important}
 .ep-forum-card .subforums-list a:hover{color:#fff!important}
 
-/* DERNIER MESSAGE */
-.ep-lastpost{position:relative;display:flex;align-items:center;gap:10px;min-height:75px;padding:10px 12px;background:#263b46;border-top:2px solid #263b46}
+/* DERNIER MESSAGE : EN BAS DE LA CARTE */
+.ep-lastpost{position:relative;display:flex;align-items:center;flex:0 0 auto;gap:10px;min-height:75px;margin-top:auto!important;padding:10px 12px;background:#263b46;border-top:2px solid #263b46}
 
 /* STATISTIQUES */
 .ep-stats{display:flex;flex-direction:column;gap:5px;min-width:45px;color:#f4ebdd;font-family:'Cinzel',serif;font-size:10px}
@@ -70,7 +73,7 @@
 /* AGORA */
 .agora-mini-info{display:none}
 .cat-agora .ep-lastpost{display:none!important}
-.cat-agora .agora-mini-info{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;background:#263b46;border-top:2px solid #263b46}
+.cat-agora .agora-mini-info{display:flex;align-items:center;justify-content:space-between;flex:0 0 auto;gap:12px;margin-top:auto;padding:12px;background:#263b46;border-top:2px solid #263b46}
 .agora-user{display:flex;align-items:center;flex:1;min-width:0;gap:10px}
 .agora-user-avatar{flex:0 0 38px;width:38px;height:38px;overflow:hidden;border:1px solid #dfb77d;border-radius:3px}
 .agora-user-avatar img{width:100%;height:100%;object-fit:cover}
@@ -112,7 +115,6 @@
 
 /* STAFF */
 .cat-staff .ep-forum-card{min-height:210px}
-.cat-staff .ep-lastpost{margin-top:auto}
 
 /* ECRIRE SON EPOPEE */
 .cat-ecriture .ep-forum-card{min-height:220px}
