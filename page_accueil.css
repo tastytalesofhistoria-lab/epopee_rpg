@@ -1,13 +1,19 @@
+
 #pa-mix{--bleu:#263b46;--nuit:#142b37;--titre:#234455;--ivoire:#e4dfd2;--pierre:#d3d0c4;--bronze:#a76635;--or:#dfb77d;--texte:#3d4545;width:100%;max-width:980px;margin:15px auto;padding:12px;background:var(--ivoire);border:1px solid var(--bronze);color:var(--texte);font-family:Arial,sans-serif;font-size:11px;box-sizing:border-box}
 #pa-mix *{box-sizing:border-box}
 #pa-mix a{color:inherit;text-decoration:none}
 #pa-mix .pa-grid{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:12px;align-items:stretch}
 #pa-mix .pa-col{display:flex;flex-direction:column;gap:10px;min-width:0}
 #pa-mix .pa-left,#pa-mix .pa-right{height:100%}
-#pa-mix .pa-box{padding:11px;background:var(--bleu);border:1px solid var(--bronze);color:var(--ivoire);height: 165px;}
+#pa-mix .pa-box{padding:11px;background:var(--bleu);border:1px solid var(--bronze);color:var(--ivoire)}
 #pa-mix .pa-title{margin:0 0 9px;padding-bottom:7px;border-bottom:1px solid var(--or);color:var(--or);font-family:Georgia,serif;font-size:15px;font-weight:bold;letter-spacing:1px;text-transform:lowercase}
-#pa-mix .pa-news{display:flex;flex-direction:column;gap:7px;color:var(--ivoire);line-height:1.5}
+#pa-mix .pa-left>.pa-box:first-child{flex:1;min-height:0}
+#pa-mix .pa-news{display:flex;flex-direction:column;gap:10px;justify-content:flex-start;padding:3px 0 7px;color:var(--ivoire);line-height:1.6}
+#pa-mix .pa-news>div{padding-bottom:7px;border-bottom:1px solid rgba(223,183,125,.22)}
+#pa-mix .pa-news>div:last-child{padding-bottom:0;border-bottom:0}
 #pa-mix .pa-news-date{display:inline-block;margin-right:5px;padding:2px 5px;background:var(--bronze);color:var(--ivoire);font-size:9px;font-weight:bold}
+#pa-mix .pa-news a{color:var(--ivoire);font-weight:bold}
+#pa-mix .pa-news a:hover{color:var(--or)}
 #pa-mix .pa-links{display:grid;grid-template-columns:1fr 1fr;gap:5px}
 #pa-mix .pa-links a{display:block;padding:8px;background:var(--pierre);border:1px solid #b6a58c;color:var(--titre);font-size:10px;text-transform:uppercase;transition:.2s}
 #pa-mix .pa-links a:before{content:"✦";margin-right:6px;color:var(--bronze);font-size:9px}
